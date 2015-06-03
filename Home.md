@@ -1,9 +1,13 @@
 # Objetivos
+Monitorar remotamente a produção de energia de estações solares dispersas geograficamente, relacionando a produção de energia com fatores ambientais como umidade, temperatura, luminosidade e filtrando ruídos nos dados causados por obstruções ocasionais.
 
-# Requisitos
-* Medir umidade
-* Medir temperatura
-* Detectar movimento
+# Metas
+1. Criar dispositivo para monitoramento de estação solar que contenha sensores de umidade, temperatura, luminosidade, tensão ou movimento.
+2. Criar dispositivo que permita a retransmissão de dados coletados por estações solares próximas.
+3. Criar dispositivo que colete dados transmitidos por estações solares próximas e que transmita os dados para um servidor (ou que seja este servidor)
+4. Criar aplicação IoT para monitorar remotamente a produção de energia de estações solares dispersas geograficamente.
+
+Observe que um mesmo dispositivo pode ser utilizado para monitor, retransmitir, coletar e apresentar os dados da estação solar.
 
 # Método
 (ações a serem realizadas/planejamento)
