@@ -10,7 +10,7 @@ Monitorar remotamente a produção de energia de estações solares dispersas ge
 Observe que um mesmo dispositivo pode ser utilizado para monitor, retransmitir, coletar e apresentar os dados da estação solar.
 
 # Método
-(ações a serem realizadas/planejamento)
+(ações a serem realizadas/planejamento de IoT com Nimbits e IBM IoT Foundation)
 
 # Resultados
 * [Projeto](Projeto)
