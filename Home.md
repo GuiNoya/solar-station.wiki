@@ -9,7 +9,20 @@ Monitorar remotamente a produção de energia de estações solares dispersas ge
 
 Observe que um mesmo dispositivo pode ser utilizado para monitor, retransmitir, coletar e apresentar os dados da estação solar.
 
-# [Componentes](Componentes)
+# Componentes
+## Hardware
+* [Arduino Uno R3](Arduino)
+* [Sensor de temperatura e umidade DHT11](DHT11)
+* [Sensor de luminosidade LDR](LDR)
+* [Sensor de presença HC-SR501](HC-SR501)
+* [Transmissor/receptor wireless nRF24L01](nRF24L01)
+* [Raspberry Pi](Raspberry Pi)
+* Jumpers (cabos)
+
+## Software
+* [MySensors e drivers para sensores](MySensors)
+* [Pimatic e plugins](Pimatic)
+
 
 # Método
 * [Instruções para montagem do hardware](Montagem do Hardware)
