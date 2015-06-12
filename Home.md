@@ -15,7 +15,7 @@ Observe que um mesmo dispositivo pode ser utilizado para monitor, retransmitir, 
 # Resultados
 * [Componentes](Componentes)
 * [Codificação](Codificação)
-* [Instruções para montagem do hardware](Montagem de Hardware)
+* [Instruções para montagem do hardware](Montagem do Hardware)
 * [Instruções para implantação do sistema](Implantação)
 * [Uso como objeto de aprendizagem](IoT)
 
