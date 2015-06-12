@@ -27,7 +27,7 @@ Observe que um mesmo dispositivo pode ser utilizado para monitor, retransmitir, 
 # Método
 * [Instruções para montagem do hardware](Montagem do Hardware)
 * [Instruções para implantação do sistema](Implantação)
-* [Disponibilização dos dados na nuvem](Nuvem)
+* [Disponibilização dos dados em nuvem](Nuvem)
 
 (ações a serem realizadas/planejamento de IoT com Nimbits e IBM IoT Foundation)
 
