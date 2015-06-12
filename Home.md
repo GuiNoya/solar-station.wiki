@@ -12,13 +12,15 @@ Observe que um mesmo dispositivo pode ser utilizado para monitor, retransmitir, 
 # [Componentes](Componentes)
 
 # Método
+* [Instruções para montagem do hardware](Montagem do Hardware)
+* [Instruções para implantação do sistema](Implantação)
+* [Disponibilização dos dados na nuvem](Nuvem)
+
 (ações a serem realizadas/planejamento de IoT com Nimbits e IBM IoT Foundation)
 
 # Resultados
-* [Componentes](Componentes)
-* [Instruções para montagem do hardware](Montagem do Hardware)
 * [Codificação](Codificação)
-* [Instruções para implantação do sistema](Implantação)
+* [Protótipo Final] (Protótipo)
 * [Uso como objeto de aprendizagem](IoT)
 
 # Conclusões
