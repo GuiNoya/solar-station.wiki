@@ -13,7 +13,7 @@ Observe que um mesmo dispositivo pode ser utilizado para monitor, retransmitir, 
 (ações a serem realizadas/planejamento de IoT com Nimbits e IBM IoT Foundation)
 
 # Resultados
-* [Projeto](Projeto)
+* [Componentes](Componentes)
 * [Codificação](Código)
 * [Instruções para montagem do hardware](InstruçõesMontagem)
 * [Instruções para implantação do sistema](Implantação)
