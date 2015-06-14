@@ -16,7 +16,7 @@ Observe que um mesmo dispositivo pode ser utilizado para monitor, retransmitir, 
 * [Sensor de luminosidade LDR](LDR)
 * [Sensor de presença HC-SR501](HC-SR501)
 * [Transmissor/receptor wireless nRF24L01](nRF24L01)
-* [Raspberry Pi](Raspberry Pi)
+* [Raspberry Pi 1 Modelo B](Raspberry Pi)
 * Jumpers (cabos)
 
 ## Software
