@@ -1,2 +1,4 @@
-![](http://upload.wikimedia.org/wikipedia/commons/3/38/Arduino_Uno_-_R3.jpg).
+![](http://commons.wikimedia.org/wiki/File%3AArduino_Uno_-_R3.jpg).
+
+Arduino é uma plataforma 
 
