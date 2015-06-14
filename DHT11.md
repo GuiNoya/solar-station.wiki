@@ -1,1 +1,1 @@
-.![](https://arduino-info.wikispaces.com/file/view/Temperature-Humidity-DHT11.jpg/545455696/Temperature-Humidity-DHT11.jpg)
+![](https://arduino-info.wikispaces.com/file/view/Temperature-Humidity-DHT11.jpg/545455696/Temperature-Humidity-DHT11.jpg)
