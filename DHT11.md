@@ -11,7 +11,7 @@ O sensor [DHT11](htttp://akizukidenshi.com/download/ds/aosong/DHT11.pdf) (ou RHT
 | Taxa de Amostragem   | 1 vez / seg        | 2 vezes / seg       |
 
 ## Pinagem
-O componente DHT11 tem 4 pinos, porém apenas 3 são utilizados, com diferentes configurações nos módulos existentes. Respectivamente, em visão frontal, são eles: Vcc, entrada e saída de dados, terra. Nos módulos, a ordem dos pinos podem variar, portanto é necessário prestar atenção.
+O componente DHT11 tem 4 pinos, porém apenas 3 são utilizados, com diferentes configurações nos módulos existentes. Respectivamente, em visão frontal, são eles: Vcc, entrada e saída de dados, não utilizado, terra. Nos módulos, a ordem dos pinos podem variar, portanto é necessário prestar atenção.
 
 Para o Vcc, pode ser utilizado 3.3V, assim como 5V.
 <!--Para o pino de dados, deve ser conectado junta ao Vcc, em 3.3V não é necessário usar nenhum resistor, mas é recomendado o uso de um cabo com menos de 20 metros. Já para 5V, para até 20 metros, deve-se usar um resistor _pull-up_ de 5.1KΩ, para distâncias maiores, deve ser analisado o resistor a ser utilizado.-->
