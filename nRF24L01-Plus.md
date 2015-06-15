@@ -6,7 +6,7 @@ O módulo usa o transceptor (transmissor e receptor) de radio frequência [NRF24
 
 O módulo possui 8 pinos, como apresentados na imagem a seguir. Como ele usa a interface SPI do Arduino, os pinos de MISO, MOSI e SCK devem, necessariamente, serem conectados nos respectivos pinos da placa.
 
-![](WIFI.png)
+<p align="center"><img width="50%" height="50%" src="WIFI.png"/></p>
 
 A tabela a seguir explica a função de cada pino.
 
