@@ -1,3 +1,5 @@
+Os desenhos dos circuitos foram gerados com a ferramenta [Fritzing](http://fritzing.org/home/), versão 0.9.2b.
+
 ## Raspberry
 <p align="center"><img src="Raspberry.jpg"/></p>
 
@@ -6,6 +8,7 @@
 <p align="center"><img src="Wireless.jpg"/></p>
 
 ## DHT11
+O pino do sinal foi conectado ao pino 3 da placa.
 <p align="center"><img src="DHT.png"/></p>
 
 ## HC SR501
