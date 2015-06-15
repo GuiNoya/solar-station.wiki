@@ -1,1 +1,1 @@
-.
+MySensors é uma arquitetura aberta de automação. Provê a comunicação sem fio entre a rede (software).
