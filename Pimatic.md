@@ -1,1 +1,1 @@
-.
+O framework [Pimatic](http://www.pimatic.org/) é uma ferramenta de gerenciamento, desenvolvido com node.js para o hardware Raspberry Pi.
