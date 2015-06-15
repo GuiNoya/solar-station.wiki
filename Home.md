@@ -25,7 +25,7 @@ Observe que um mesmo dispositivo pode ser utilizado para monitor, retransmitir, 
 
 
 # Método
-* [Instruções para montagem do hardware](Montagem do Hardware)
+* [Montagem do hardware](Montagem do Hardware)
 * [Instruções para implantação do sistema](Implantação)
 * [Disponibilização dos dados em nuvem](Nuvem)
 
