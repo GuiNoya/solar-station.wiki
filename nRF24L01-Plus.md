@@ -1,3 +1,20 @@
+<p align="center"><img width="50%" height="50%" src="https://upload.wikimedia.org/wikipedia/commons/0/07/NRF24l01_Nordic_Semiconductor_radio.JPG"/></p>
+
 Um modo de criar uma rede sem fio é com o módulo NRF24L01+.
 
 O módulo usa o transceptor (transmissor e receptor) de radio frequência [NRF24L01+](http://www.mysensors.org/radio/nRF24L01Plus.pdf), da Nordic, que trabalha em uma frequência de 2.4GHz, possui uma pequena antena embutida (que opera em até 2Mbps) e funciona com alimentação de 1.9-3.6V. Seu regulador de tensão interno possibilita que seja ligado em 3.3V ou 5V.
+
+O módulo possui 8 pinos, como apresentados na imagem a seguir. Como ele usa a interface SPI do Arduino, os pinos de MISO, MOSI e SCK devem, necessariamente, serem conectados nos respectivos pinos da placa.
+
+| Pino | Função |
+| :--: | :----: |
+| IRQ | Interrupção |
+| MISO |
+| MOSI |
+| SCK |
+| CSN |
+| CE |
+| VCC | 3,3V |
+| GND | Terra |
+
+
