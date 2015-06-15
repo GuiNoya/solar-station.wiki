@@ -3,6 +3,7 @@
 
 ## nRF24L01+
 <p align="center"><img src="Wireless.png"/></p>
+<p align="center"><img src="Wireless.jpg"/></p>
 
 ## DHT11
 <p align="center"><img src="DHT.png"/></p>
