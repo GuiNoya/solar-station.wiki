@@ -16,7 +16,7 @@ O componente DHT11 tem 4 pinos, porém apenas 3 são utilizados, com diferentes 
 Para o Vcc, pode ser utilizado 3.3V, assim como 5V.
 <!--Para o pino de dados, deve ser conectado junta ao Vcc, em 3.3V não é necessário usar nenhum resistor, mas é recomendado o uso de um cabo com menos de 20 metros. Já para 5V, para até 20 metros, deve-se usar um resistor _pull-up_ de 5.1KΩ, para distâncias maiores, deve ser analisado o resistor a ser utilizado.-->
 
-#Leitura dos Dados
+## Leitura dos Dados
 O pino de dados deve ser conectado ao modo digital do microcontrolador. Para ler os dados, deve-se mandar uma alteração para sinal alto e, em seguida, ler os 40 bits seguintes.
 
 Em tais bits, cada octeto respectivamente, representam: Parte inteira da umidade, parte decimal da umidade, parte inteira da temperatura, parte decimal da temperatura e o último octeto representa a checagem por soma dos dados, ou seja, ao receber os dados é possível validá-los somando os 4 primeiros octetos, esta soma deve ser igual ao último octeto.
