@@ -16,4 +16,4 @@ Há dois modos de trabalho, determinado por _jumpers_ (também sob o módulo):
 * Trigger repetível (High; Padrão): o sensor continuará em um estado de 'verdadeiro'(1) enquanto o objeto estiver no espaço de detecção.
 
 ## Pinagem
-O módulo possui 3 pinos: sinal digital, terra e Vcc (5V).
+O módulo possui 3 pinos: sinal digital, terra e Vcc (5V), normalmente, identificados na placa.
