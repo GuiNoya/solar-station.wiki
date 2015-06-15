@@ -17,4 +17,4 @@ O módulo possui 8 pinos, como apresentados na imagem a seguir. Como ele usa a i
 | VCC | 3,3V |
 | GND | Terra |
 
-
+![](WIFI.png)
