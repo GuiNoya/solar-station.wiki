@@ -5,14 +5,15 @@ Os desenhos dos circuitos foram gerados com a ferramenta [Fritzing](http://fritz
 
 ## nRF24L01+
 Respeitando a interface SPI, as conexões foram feitas da forma:
+
 | Pino Transceptor | Pino Arduino |
-| :--: | :----: |
+| :----: | :----: |
 | IRQ | 2 |
 | MISO | 12 |
 | MOSI | 11 |
 | SCK | 13 |
 | CSN | 10 |
-| CE | 9|
+| CE | 9 |
 
 <p align="center"><img src="Wireless.png"/></p>
 <p align="center"><img src="Wireless.jpg"/></p>
