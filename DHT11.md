@@ -2,7 +2,7 @@
 
 ## Especificação
 
-O sensor [DHT11](htttp://akizukidenshi.com/download/ds/aosong/DHT11.pdf) (ou RHT01) é utilizado para medir temperatura e umidade. É um sensor de baixo custo, pequeno tamanho e fácil uso. Existem outros sensores que fazem estas medições, porém as dois mais usados são o DHT11 e DHT22. Uma breve comparação é dada pela seguinte tabela:
+O sensor [DHT11](http://akizukidenshi.com/download/ds/aosong/DHT11.pdf) (ou RHT01) é utilizado para medir temperatura e umidade. É um sensor de baixo custo, pequeno tamanho e fácil uso. Existem outros sensores que fazem estas medições, porém as dois mais usados são o DHT11 e DHT22. Uma breve comparação é dada pela seguinte tabela:
 
 |                      | DTH11              | DTH22               |
 |:---------------------|:------------------:|:-------------------:|
