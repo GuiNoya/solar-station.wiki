@@ -17,7 +17,7 @@ Observe que um mesmo dispositivo pode ser utilizado para monitor, retransmitir, 
 * [Sensor de presença HC-SR501](HC-SR501)
 * [Tranceptor wireless nRF24L01+](nRF24L01 Plus)
 * [Raspberry Pi 1 Modelo B](Raspberry Pi)
-* Jumpers (cabos)
+* [Estrutura de produtos](BOM)
 
 ## Software
 * [MySensors e drivers para sensores](MySensors)
