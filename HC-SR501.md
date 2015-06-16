@@ -9,7 +9,7 @@ Embaixo do sensor, há dois potenciômetros, um para regulagem do tempo de esper
 
 <p align="center"><img src="pir1.jpg"/></p>
 
-O ângulo de detecção é até 100º e trabalha com temperaturas de -15~+70ºC.
+O ângulo de detecção é até 120º e trabalha com temperaturas de -15~+70ºC.
 
 Há dois modos de trabalho, determinado por _jumpers_ (também sob o módulo):
 * Trigger não repetível (Low): o sensor muda o estado para 'falso'(0) depois do tempo de espera, mesmo que ainda esteja detectando o objeto.
