@@ -14,3 +14,5 @@ Está apresentada aqui a "lista de compra" dos componentes usados no projeto.
 | Teclado USB | 1 | | |
 
 Custo Aproximado Total: 
+
+É possível utilizar o mesmo Arduino para mais de um sensor ou atuador, conseguindo assim economizar no número de produtos usados, fazendo algumas alterações na codificação e pinagem.
