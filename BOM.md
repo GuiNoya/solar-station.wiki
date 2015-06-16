@@ -10,5 +10,7 @@ Está apresentada aqui a "lista de compra" dos componentes usados no projeto.
 | Sensor de luminosidade LDR | 1 | | |
 | Jumpers (cabos) | 50 | | |
 | Resistor 10KΩ | 1 | | |
+| Cartão SD 4GB | 1 | | |
+| Teclado USB | 1 | | |
 
 Custo Aproximado Total: 
