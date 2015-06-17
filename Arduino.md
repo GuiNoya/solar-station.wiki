@@ -8,7 +8,9 @@ As unidades são compostas por pinos digitais e analógicos para entrada e saíd
 As variações dos componentes criam diferentes versões da plataforma. A maioria dos circuitos oficiais do Arduino são fabricados pela SmartProjects, na Itália.
 
 ## História
-O primeiro Arduino foi lançado em 2005. O objetivo dos desenvolvedores era oferecer um jeito fácil e barato de criar dispositivos que interagissem com o ambiente (por meio de sensores e atuadores). O nome vem de um bar em Ivrea, Itália, onde alguns dos fundadores se encontravam.
+O primeiro Arduino foi lançado em 2005. O objetivo dos desenvolvedores era oferecer um jeito fácil e barato de criar dispositivos que interagissem com o ambiente (por meio de sensores e atuadores).
+
+O nome vem de um bar em Ivrea, Itália, onde alguns dos fundadores se encontravam.
 
 ## Programação
 O projeto Arduino oferece um ambiente de desenvolvimento, IDE, chamado Arduino Software, para facilitar a criação dos programas e seu envio à placa Arduino. 
@@ -34,6 +36,5 @@ A versão usada no projeto foi o [Arduino Uno](http://www.arduino.cc/en/Main/Ard
 "Uno" quer dizer "Um" em italiano, e marca o lançamento do Arduino 1.0, e é o modelo de referência para a plataforma.
 
 A placa pode ser alimentada pela porta USB, por uma fonte (bateria ou transformador) ou pelo conjunto de pinos de alimentação presentes nela: pino VIN (entrada ou saída de tensão), pinos terra (fechamento dos circuitos), e dois pinos de saída, um de 5V e um de 3,3V.
-
 
 <p align="center"><img src="http://upload.wikimedia.org/wikipedia/commons/3/38/Arduino_Uno_-_R3.jpg"/></p>
