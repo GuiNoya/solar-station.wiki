@@ -1,7 +1,7 @@
 <p align="center"><img src="https://upload.wikimedia.org/wikipedia/commons/4/42/Arduino_Uno_logo.png"/></p>
 
 ## Definição
-Arduino é uma plataforma física, uma placa de desenvolvimento, de hardware e código aberto, que tem como base um microcontrolador (componente eletrônico de potência baixa, formado por processador, memória e dispositivos de entrada e saída, programável) Atmel AVR.
+[Arduino](http://www.arduino.cc/) é uma plataforma física, uma placa de desenvolvimento, de hardware e código aberto, que tem como base um microcontrolador (componente eletrônico de potência baixa, formado por processador, memória e dispositivos de entrada e saída, programável) Atmel AVR.
 
 As unidades são compostas por pinos digitais e analógicos para entrada e saída de dados e entrada USB e/ou serial. Elas não possuem recursos de rede, mas podem ser combinadas com outros Arduinos, chamados de _shield_, que oferecem funcionalidades específicas, como rede.
 
