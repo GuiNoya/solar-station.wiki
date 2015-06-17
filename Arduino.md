@@ -3,9 +3,9 @@
 ## Definição
 Arduino é uma plataforma física, uma placa de desenvolvimento, de hardware e código aberto, que tem como base um microcontrolador (componente eletrônico de potência baixa, formado por processador, memória e dispositivos de entrada e saída, programável) Atmel AVR.
 
-As unidades são compostas por pinos digitais e analógicos para entrada e saída de dados e entrada USB e/ou serial. Elas não possuem recursos de rede, mas podem ser combinadas com outros Arduinos, chamados de _shield_, que oferecem funcionalidades específicas, como rede. As variações dos componentes criam diferentes versões da plataforma.
+As unidades são compostas por pinos digitais e analógicos para entrada e saída de dados e entrada USB e/ou serial. Elas não possuem recursos de rede, mas podem ser combinadas com outros Arduinos, chamados de _shield_, que oferecem funcionalidades específicas, como rede.
 
-A maioria dos circuitos oficiais do Arduino são fabricados pela SmartProjects, na Itália.
+As variações dos componentes criam diferentes versões da plataforma. A maioria dos circuitos oficiais do Arduino são fabricados pela SmartProjects, na Itália.
 
 ## História
 O primeiro Arduino foi lançado em 2005. O objetivo dos desenvolvedores era oferecer um jeito fácil e barato de criar dispositivos que interagissem com o ambiente (por meio de sensores e atuadores). O nome vem de um bar em Ivrea, Itália, onde alguns dos fundadores se encontravam.
