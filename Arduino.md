@@ -33,7 +33,7 @@ Na função _setup()_ inicia-se os periféricos, define-se os pinos usados e as 
 ## Arduino Uno
 A versão usada no projeto foi o [Arduino Uno](http://www.arduino.cc/en/Main/ArduinoBoardUno), que roda no [Atmega328](http://www.atmel.com/Images/doc8161.pdf). Ele possui 14 pinos de entrada e saída digitais (com  6 provendo saídas PMW) e 6 pinos para entrada e saída de valores analógicos, uma porta USB, um cristal oscilador de 16MHz, uma entrada de alimentação (7-12V), uma conexão ICSP (protocolo para gravação de software no microcontrolador) e um botão de reset.
 
-"Uno" quer dizer "Um" em italiano, e marca o lançamento do Arduino 1.0, e é o modelo de referência para a plataforma.
+"Uno" quer dizer "Um" em italiano, e marca o lançamento do Arduino 1.0. É o modelo de referência para a plataforma.
 
 A placa pode ser alimentada pela porta USB, por uma fonte (bateria ou transformador) ou pelo conjunto de pinos de alimentação presentes nela: pino VIN (entrada ou saída de tensão), pinos terra (fechamento dos circuitos), e dois pinos de saída, um de 5V e um de 3,3V.
 
