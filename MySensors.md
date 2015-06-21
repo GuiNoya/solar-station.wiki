@@ -1,1 +1,1 @@
-[MySensors](http://www.mysensors.org/) é uma arquitetura aberta de automação. Provê a comunicação sem fio entre a rede (software).
+[MySensors](http://www.mysensors.org/) é uma arquitetura aberta de automação. Ela provê a comunicação sem fio entre a rede (software).
