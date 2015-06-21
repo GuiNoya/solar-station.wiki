@@ -1,5 +1,7 @@
 Os desenhos dos circuitos foram gerados com a ferramenta [Fritzing](http://fritzing.org/home/), versão 0.9.2b.
 
+As protoboards presentes nas imagens servem apenas para auxiliar na mostra dos circuitos dos dispositivos, não precisam ser usadas no circuito real.
+
 ## Raspberry
 <p align="center"><img src="Raspberry.jpg"/></p>
 
