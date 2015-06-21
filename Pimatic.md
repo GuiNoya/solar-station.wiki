@@ -68,7 +68,7 @@ O id deve ser único, o nome deve ser uma descrição significativa e o atributo
 ```
 {
   "id": "id-rule",
-  "rule":  "condição-rule"
+  "rule": "condição-rule"
 }
 ```
 O id deve ser úncio e o campo da regra é uma condição do formato "if... then..."
