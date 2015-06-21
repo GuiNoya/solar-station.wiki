@@ -53,7 +53,7 @@ O arquivo de configuração do Pimatic é no formato json e inclui 4 sessões:
 
 Sessões:
 * Settings (Definições): Configuração para os servidores HTTP e HTTPS. Na configuração inicial, só o servidor HTTP está habilitado e configurado para rodar na porta 80. A senha e o nome de usuário devem estar corretos para autentificação (se esta estiver habilitada).
-* Plugins (Plugins): Forma ` { "plugin": "plugin-name"` }, onde _plugin-name_ é o nome e diretório do plugin a ser incluído no framework. Todos devem ser instalados no diretório _node_modules_, com o prefixo "pimatic-"
+* Plugins (Plugins): Forma ` { "plugin": "plugin-name"` }, onde _plugin-name_ é o nome e diretório do plugin a ser incluído no framework. Todos devem ser instalados no diretório _node_modules_, com o prefixo "pimatic-". [Plugins disponíveis](http://www.pimatic.org/pages/plugins/).
 * Devices (Dispositivos): Forma
 ```
 {
