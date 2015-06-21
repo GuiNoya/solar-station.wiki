@@ -1,1 +1,4 @@
 [Códigos](Codificação)
+
+Repetidor
+
