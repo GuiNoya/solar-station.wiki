@@ -19,3 +19,42 @@ Essa versão tem duas portas USB, 512Mb de RAM e uma porta Ethernet de 100Mb, al
 A imagem do sistema operacional pode ser baixada em [https://www.raspberrypi.org/downloads/](https://www.raspberrypi.org/downloads/). 
 
 O passo seguinte é a instalação no cartão de memória. O site oficial apresenta guias para [Windows](https://www.raspberrypi.org/documentation/installation/installing-images/windows.md), [Linux](https://www.raspberrypi.org/documentation/installation/installing-images/linux.md) e [Mac OS](https://www.raspberrypi.org/documentation/installation/installing-images/mac.md).
+
+**Login padrão**: pi   
+**Senha**: raspberry   
+
+Atualizações podem ser instaladas com a seguinte sequência de comandos (dentro do sistema do cartão):
+```
+sudo apt-get update
+sudo apt-get upgrade
+sudo reboot
+```
+
+Os parâmetros básicos podem ser configurados como segue:
+* Rede (os IPs podem ser alterados como necessário):
+```
+sudo nano /etc/network/interfaces
+#iface eth0 inet dhcp
+    iface eth0 inet static
+    address 10.0.1.5
+    netmask 255.255.255.0
+    gateway 10.0.1.1
+    nameserver 10.0.1.1
+```
+
++ Configurações do sistema (os campos podem ser alterados como necessário):
+```
+sudo raspi-config
+    1. Expand Filesystem
+    2. Change User Password
+        test
+    4. Internationalisation Options
+        I2. Change Timezone
+            Americas / Brazil
+    8. Advanced Options
+        A2. Hostname
+            mysensors
+        A3. Memory Split
+            16
+Finish
+```
