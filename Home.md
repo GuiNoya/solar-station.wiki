@@ -10,6 +10,9 @@ Monitorar remotamente a produção de energia de estações solares dispersas ge
 Observe que um mesmo dispositivo pode ser utilizado para monitor, retransmitir, coletar e apresentar os dados da estação solar.
 
 # Componentes
+## Visão geral
+Os sensores usados atuam sobre plataformas de hardware aberto (Arduino). A comunicação sem fio foi implantada com a arquitetura aberta MySensors. A ferramenta de gerenciamento é o framework Pimatic, feito para o hardware Raspberry Pi.
+
 ## Hardware
 * [Arduino Uno R3](Arduino)
 * [Sensor de temperatura e umidade DHT11](DHT11)
