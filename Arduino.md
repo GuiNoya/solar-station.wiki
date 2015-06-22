@@ -30,6 +30,8 @@ void loop () {...}
 
 Na função _setup()_ inicia-se os periféricos, define-se os pinos usados e as configurações iniciais. A função _loop()_ contém o corpo do programa e será executada repetidamente, enquanto o Arduíno estiver ativo.
 
+Antes de subir o código para a placa, é bom verificar se o tipo correto de Arduino está selecionado: Ferramentas -> Placa. Além disso, é necessário que a porta correta esteja marcada: Ferramentas -> Porta.
+
 ## Arduino Uno
 A versão usada no projeto foi o [Arduino Uno](http://www.arduino.cc/en/Main/ArduinoBoardUno), que roda no [Atmega328](http://www.atmel.com/Images/doc8161.pdf). Ele possui 14 pinos de entrada e saída digitais (com  6 provendo saídas PMW) e 6 pinos para entrada e saída de valores analógicos, uma porta USB, um cristal oscilador de 16MHz, uma entrada de alimentação (7-12V), uma conexão ICSP (protocolo para gravação de software no microcontrolador) e um botão de reset.
 
