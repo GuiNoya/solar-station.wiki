@@ -15,6 +15,8 @@ O nome vem de um bar em Ivrea, Itália, onde alguns dos fundadores se encontrava
 ## Programação
 O projeto Arduino oferece um ambiente de desenvolvimento, IDE, chamado Arduino Software, para facilitar a criação dos programas e seu envio à placa Arduino. 
 
+<p align="center"><img src="ide.png"/></p>
+
 A IDE pode ser baixada no [site oficial](http://www.arduino.cc/en/Main/Software) e é compatível com Windows, Linux e Mac OS X.
 
 Enquanto que os códigos são escritos em C e C++, o ambiente é escrito em Java e deriva da IDE dos projetos Processing e Wiring.
