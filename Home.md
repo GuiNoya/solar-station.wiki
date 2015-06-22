@@ -32,7 +32,7 @@ Os sensores usados atuam sobre plataformas de hardware aberto (Arduino). A comun
 * [Instruções para implantação do sistema](Implantação)
 * [Disponibilização dos dados em nuvem](Nuvem)
 
-(ações a serem realizadas/planejamento de IoT com Nimbits e IBM IoT Foundation)
+<!--(ações a serem realizadas/planejamento de IoT com Nimbits e IBM IoT Foundation)-->
 
 # Resultados
 * [Codificação](Codificação)
