@@ -1,3 +1,4 @@
+## Definição
 [MySensors](http://www.mysensors.org/) é uma arquitetura aberta de automação. Ela provê a comunicação sem fio entre a rede (software).
 
 A ideia por trás da arquitetura é combinar a "Internet das Coisas" com o "Faça você mesmo" e criar o "[Internet das Suas Coisas](http://www.mysensors.org/about/iot)", na qual pode-se unir um Arduino, um pequeno rádio transceptor e gerar atuadores e sensores para ler e controlar o mundo.
