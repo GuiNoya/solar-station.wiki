@@ -15,6 +15,6 @@ Está apresentada aqui a "lista de compra" dos componentes usados no projeto.
 
 Custo Aproximado Total: R$ 325.
 
-Todos os componentes podem ser encontrados em lojas brasileiras, mas são muito mais baratos comprando da China (a entrega demora um pouco mais).
+Todos os componentes podem ser encontrados em lojas brasileiras, mas são muito mais baratos comprando da China, mas a entrega pode levar algumas semanas.
 
 É possível utilizar o mesmo Arduino para mais de um sensor ou atuador, conseguindo assim economizar no número de produtos usados, fazendo algumas alterações na codificação e pinagem.
