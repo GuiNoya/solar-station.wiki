@@ -29,14 +29,13 @@ Os sensores usados atuam sobre plataformas de hardware aberto (Arduino, IDE 1.6.
 
 # Método
 * [Montagem do hardware](Montagem do Hardware)
-* [Instruções para implantação do sistema](Implantação)
+* [Implantação do sistema](Implantação)
 * [Disponibilização dos dados em nuvem](Nuvem)
 
 <!--(ações a serem realizadas/planejamento de IoT com Nimbits e IBM IoT Foundation)-->
 
 # Resultados
 * [Codificação](Codificação)
-* [Protótipo Final] (Protótipo)
 * [Uso como objeto de aprendizagem](IoT)
 
 # Conclusões
