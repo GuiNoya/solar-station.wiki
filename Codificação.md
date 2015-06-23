@@ -8,7 +8,16 @@ Os códigos usados são apresentados a seguir, com as alterações necessárias 
 
 ## Pimatic
 Sessões no arquivo de configuração [config.json](../blob/master/Pimatic/config.json):
-* Plugins: Foram inseridos o [plugin do MySensors](http://pimatic.org/plugins/pimatic-mysensors/) (hoje, em versão Beta, para servir de controlador), dos [sensores DHT](http://pimatic.org/plugins/pimatic-dht-sensors/), de [informações do sistema](http://pimatic.org/plugins/pimatic-sysinfo/) (temperatura do Arduino, uso de memória, CPU) e o [plugin de frontend](http://pimatic.org/plugins/pimatic-mobile-frontend/), para prover uma interface JQuery.
+
+* Servidor
+```
+"httpServer": {
+    "enabled": true,
+    "port": 80
+}
+```
+
+* Foram inseridos o [plugin do MySensors](http://pimatic.org/plugins/pimatic-mysensors/) (hoje, em versão Beta, para servir de controlador dos sensores), de [informações do sistema](http://pimatic.org/plugins/pimatic-sysinfo/) (temperatura do Arduino, uso de memória, CPU) e o [plugin de frontend](http://pimatic.org/plugins/pimatic-mobile-frontend/), para prover uma interface JQuery.
 
 ```
 "plugins": [
@@ -22,9 +31,6 @@ Sessões no arquivo de configuração [config.json](../blob/master/Pimatic/confi
       }
     },
     {
-      "plugin": "dht-sensors"
-    },
-    {
       "plugin": "sysinfo"
     },
     {
@@ -32,7 +38,8 @@ Sessões no arquivo de configuração [config.json](../blob/master/Pimatic/confi
     }
 ],
 ```
-* Dispositivos:
+
+* Os dispositivos usados (sensor de movimento, temperatura/umidade e luminosidade, e sistema) foram devidamente registrados e identificados:
 ```
 "devices": [
     {
@@ -53,9 +60,9 @@ Sessões no arquivo de configuração [config.json](../blob/master/Pimatic/confi
       "sensorid": 0
     },
     {
-      "class": "MySensorsPIR",
       "id": "PIR",
       "name": "PIR",
+      "class": "MySensorsPIR",
       "nodeid": 15,
       "sensorid": 1,
       "resetTime": 8000
@@ -88,6 +95,41 @@ Sessões no arquivo de configuração [config.json](../blob/master/Pimatic/confi
         }
       ]
     }
-]
+],
 ```
+
+* Usuários: login e privilégios
+```
+"users": [
+    {
+      "username": "admin",
+      "password": "pimatic",
+      "role": "admin"
+    }
+],
+```
+
+```
+"roles": [
+    {
+      "name": "admin",
+      "permissions": {
+        "pages": "write",
+        "rules": "write",
+        "variables": "write",
+        "messages": "write",
+        "events": "write",
+        "devices": "write",
+        "groups": "write",
+        "plugins": "write",
+        "updates": "write",
+        "database": "write",
+        "config": "write",
+        "controlDevices": true,
+        "restart": true
+      }
+    }
+],
+```
+
 ## Nuvem
