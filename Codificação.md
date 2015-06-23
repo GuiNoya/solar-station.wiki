@@ -8,7 +8,7 @@ Os códigos usados são apresentados a seguir, com as alterações necessárias 
 
 ## Pimatic
 Sessões no arquivo de configuração [config.json](../blob/master/Pimatic/config.json):
-* Plugins
-* Devices
+* Plugins: Foram inseridos o [plugin do MySensors](http://pimatic.org/plugins/pimatic-mysensors/) (hoje, em versão Beta, para servir de controlador), 
+* Devices:
 
 ## Nuvem
