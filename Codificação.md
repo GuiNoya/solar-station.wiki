@@ -4,7 +4,7 @@ Os códigos usados são apresentados a seguir, com as alterações necessárias 
 * [Repetidor](../../blob/master/Sketches/RepeaterNode.ino) (libraries -> My Sensors -> RepeaterNode)
 * [Sensor de Temperatura e Humidade](../../blob/master/Sketches/HumiditySensor.ino) (libraries -> My Sensors -> HumiditySensor)
 * [Sensor de Luminosidade](../../blob/master/Sketches/LightSensor.ino) (libraries -> My Sensors -> LightSensor)
-* [Sensor de Movimento](../../blob/master/Sketches/MotionSensory.ino) (libraries -> My Sensors -> MotionSensor)
+* [Sensor de Movimento](../../blob/master/Sketches/MotionSensor.ino) (libraries -> My Sensors -> MotionSensor)
 
 ## Pimatic
 
