@@ -23,7 +23,7 @@ Os sensores usados atuam sobre plataformas de hardware aberto (Arduino, IDE 1.6.
 * [Estrutura de produtos](BOM)
 
 ## Software
-* [MySensors e drivers para sensores](MySensors)
+* [MySensors e bibliotecas para sensores](MySensors)
 * [Pimatic e plugins](Pimatic)
 
 
