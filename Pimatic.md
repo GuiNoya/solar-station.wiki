@@ -73,4 +73,4 @@ O id deve ser único, o nome deve ser uma descrição significativa e o atributo
 ```
 O id deve ser úncio e o campo da regra é uma condição do formato "if... then..."
 
-Outras informações podem ser encontradas [aqui](http://www.pimatic.org/guide/getting-started/).
+Outras informações podem ser encontradas [aqui](http://pimatic.org/pages/config/).
