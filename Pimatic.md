@@ -13,9 +13,10 @@ sudo mkdir /opt/node
 wget http://nodejs.org/dist/v0.12.4/node-v0.12.4-linux-x86.tar.gz
 tar xvzf node-v0.12.4-linux-x86.tar.gz
 sudo cp -r node-v0.12.4-linux-x86/* /opt/node
-sudo echo 'NODE_JS_HOME="/opt/node"
-           PATH="$PATH:$NODE_JS_HOME/bin"
-           export PATH' > /etc/profile
+sudo nano /etc/profile
+    NODE_JS_HOME="/opt/node"
+    PATH="$PATH:$NODE_JS_HOME/bin"
+    export PATH
 sudo reboot
 ```
 
