@@ -21,7 +21,7 @@ Pela distância entre a placa solar, onde os dados são emitidos, até onde eles
 ## Transmissão e Recepção
 Para receber os dados vindos dos sensores (ou de um repetidor), é necessário conectar um Gateway (Arduino com código do gateway do MySensors + nRF24L01+) à Raspberry (via USB).
 
-Para transmitir os dados lidos, é necessário conectar ao Arduino, além do sensor, também um tranceptor nRF24L01+. Os códigos do MySensors já vêm com os comandos para fazer essa transmissão.
+Para transmitir os dados, é necessário conectar ao Arduino, além do sensor, também um tranceptor nRF24L01+. Os códigos do MySensors já vêm com os comandos para fazer essa transmissão.
 
 ## Plugins
 Para o Pimatic, usou-se:
