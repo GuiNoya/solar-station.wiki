@@ -33,13 +33,13 @@ O pino do sinal foi conectado ao pino A0 da placa.
 <p align="center"><img src="LDR.png"/></p>
 
 ## Unindo
-### Os 3 sensores
-Compartilhamento de voltagem e terra.
-<p align="center"><img src="Sensores.png"/></p>
-
 ### Um sensor + rede sem fio
 <p align="center"><img src="DHT_Rede.png"/></p>
 
 ### Raspberry + rede sem fio
 Integração do Arduino com transceptor à Raspberry.
 <p align="center"><img src="Raspberry_Rede.jpg"/></p>
+
+### Os 3 sensores
+Compartilhamento de voltagem e terra.
+<p align="center"><img src="Sensores.png"/></p>
