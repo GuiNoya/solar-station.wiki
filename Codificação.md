@@ -25,17 +25,10 @@ Sessões no arquivo de configuração [config.json](../blob/master/Pimatic/confi
       "plugin": "mysensors",
       "driver": "serialport",
       "protocols": "1.4.1",
-      "driverOptions": {
-        "serialDevice": "/dev/ttyACM0",
-        "baudrate": 115200
-      }
+      "driverOptions": { "serialDevice": "/dev/ttyACM0", "baudrate": 115200 }
     },
-    {
-      "plugin": "sysinfo"
-    },
-    {
-      "plugin": "mobile-frontend"
-    }
+    { "plugin": "sysinfo" },
+    { "plugin": "mobile-frontend" }
 ],
 ```
 
@@ -48,10 +41,7 @@ Sessões no arquivo de configuração [config.json](../blob/master/Pimatic/confi
       "name": "DHT11",
       "class": "MySensorsDHT",
       "nodeid": 3,
-      "sensorid": [
-        0,
-        1
-      ]
+      "sensorid": [ 0, 1 ]
     },
     {
       "id": "Light",
@@ -73,28 +63,16 @@ Sessões no arquivo de configuração [config.json](../blob/master/Pimatic/confi
       "id": "syssensor-system",
       "name": "System",
       "attributes": [
-        {
-          "name": "cpu"
-        },
-        {
-          "name": "memory"
-        },
-        {
-          "name": "diskusage",
-          "path": "/"
-        }
+        { "name": "cpu" },
+        { "name": "memory" },
+        { "name": "diskusage", "path": "/" }
       ]
     },
     {
       "class": "SystemSensor",
       "id": "syssensor-temp",
       "name": "System Temp.",
-      "attributes": [
-        {
-          "name": "temperature",
-          "interval": 5000
-        }
-      ]
+      "attributes": [ { "name": "temperature", "interval": 5000 } ]
     }
 ],
 ```
