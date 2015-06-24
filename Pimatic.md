@@ -77,3 +77,6 @@ Outras informações podem ser encontradas [aqui](http://pimatic.org/pages/confi
 
 ## Banco de Dados
 O framework provê armazenamento dos dados em um banco de dados SQLite, MySQL e PostGreSQL. Por padrão, usa-se o módulo [sqlite3](https://www.npmjs.com/package/sqlite3).
+
+## Acesso à Interface
+Depois do framework ser iniciado, sua interface gráfica pode ser acessada em um navegador por meio do IP atribuído ao Arduíno, pela porta configurada no servidor.
