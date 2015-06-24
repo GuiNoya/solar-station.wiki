@@ -41,5 +41,5 @@ Integração do Arduino com transceptor à Raspberry.
 <p align="center"><img src="Raspberry_Rede.jpg"/></p>
 
 ### Os 3 sensores
-Compartilhamento de voltagem e terra.
+Compartilhamento de voltagem e terra (pode ser necessário usar uma fonte externa de 5V)
 <p align="center"><img src="Sensores.png"/></p>
