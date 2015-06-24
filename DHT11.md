@@ -2,7 +2,7 @@
 
 ## Especificação
 
-O sensor [DHT11](http://akizukidenshi.com/download/ds/aosong/DHT11.pdf) (ou RHT01) é utilizado para medir temperatura e umidade. É um sensor de baixo custo, pequeno tamanho e fácil uso. Existem outros sensores que fazem estas medições, porém as dois mais usados são o DHT11 e DHT22. Uma breve comparação é dada pela seguinte tabela:
+O sensor [DHT11](http://akizukidenshi.com/download/ds/aosong/DHT11.pdf) (ou RHT01) é utilizado para medir temperatura e umidade. É um sensor de baixo custo, pequeno tamanho e uso fácil. Existem outros sensores que fazem estas medições, porém as dois mais usados são o DHT11 e DHT22. Uma breve comparação é dada pela seguinte tabela:
 
 |                      | DTH11              | DTH22               |
 |:---------------------|:------------------:|:-------------------:|
@@ -19,6 +19,6 @@ Para o Vcc, pode ser utilizado 3.3V, assim como 5V.
 ## Leitura dos Dados
 O pino de dados deve ser conectado ao modo digital do microcontrolador. Para ler os dados, deve-se mandar uma alteração para sinal alto e, em seguida, ler os 40 bits seguintes.
 
-Em tais bits, cada octeto respectivamente, representam: Parte inteira da umidade, parte decimal da umidade, parte inteira da temperatura, parte decimal da temperatura e o último octeto representa a checagem por soma dos dados, ou seja, ao receber os dados é possível validá-los somando os 4 primeiros octetos, esta soma deve ser igual ao último octeto.
+Em tais bits, cada octeto respectivamente, representam: Parte inteira da umidade, parte decimal da umidade, parte inteira da temperatura, parte decimal da temperatura e o último octeto representa a checagem por soma dos dados (ao receber os dados é possível validá-los somando os 4 primeiros octetos, esta soma deve ser igual ao último octeto).
 
-Módulos devem ser preferencialmente usados, devido a eles usarem resistores para tentar melhorar a precisão das leituras do sensor.
+Módulos devem ser preferencialmente usados, pois contam com resistores para tentar melhorar a precisão das leituras do sensor.
