@@ -5,11 +5,9 @@ A ideia por trás da arquitetura é combinar a "Internet das Coisas" com o "Faç
 
 A plataforma provê [exemplos](http://www.mysensors.org/build/) de como construir os sensores sem fio, a comunicação entre eles, plugins para [controladores](http://www.mysensors.org/controller/), informações sobre os componentes, [fórum](http://forum.mysensors.org/) para discussão, um guia de [compras](http://www.mysensors.org/store/) e, principalmente, as bibliotecas (de código aberto) para o Arduino.
 
-## Bibliotecas dos Sensores
+## Bilioteca
 O primeiro passo é [baixar a biblioteca](http://www.mysensors.org/download/). É recomendado a versão estável mais recente.
 
 Para ver qual o diretório do Arduino Software para bibliotecas: Arquivo -> Preferências -> Local do Sketchbook. Ao extrair o zip, tudo que estiver dentro de Arduino-master/libraries deve ser colocado na pasta libraries que se encontra em tal diretório.
 
 Os códigos podem ser abertos na IDE indo em Arquivo -> Exemplos, selecionando a biblioteca e o _sketch_ desejados.
-
-
