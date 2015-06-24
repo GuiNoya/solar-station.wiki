@@ -1,3 +1,5 @@
+<p align="center"><img src="http://www.mysensors.org/MySensorsLogo.png"/></p>
+
 ## Definição
 [MySensors](http://www.mysensors.org/) é uma arquitetura aberta de automação. Ela provê a comunicação sem fio entre a rede (software).
 
