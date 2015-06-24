@@ -1,7 +1,7 @@
 <p align="center"><img src="pir2.jpg"/></p>
 
 ## Especificação
-O [HC-SR501](http://www.datasheetspdf.com/PDF/HC-SR501/775434/1) é um sensor infravermelho passivo (PIR) de presença/movimento. Ele é capaz de detectar a mudança de luz infravermelha em seu campo de visão emitida, por exemplo, pela radiação do corpo humano.
+O [HC-SR501](http://www.datasheetspdf.com/PDF/HC-SR501/775434/1) é um sensor infravermelho passivo de presença/movimento (PIR). Ele é capaz de detectar a mudança de luz infravermelha em seu campo de visão emitida, por exemplo, pela radiação do corpo humano.
 
 O módulo usa o design de sonda alemão LHI778, é de alta sensibilidade e confiabilidade, e tem um consumo baixíssimo de tensão.
 
