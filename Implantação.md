@@ -9,7 +9,9 @@ Os sensores usados atuam sobre plataformas de hardware aberto (Arduino, IDE 1.6.
 5. Instalar Pimatic e testar
 6. Configurar plugins e dispositivos no Pimatic
 7. Ligar sensores e testar recebimento de dados pelo Pimatic
-8. 
+8. Conectar com armazenamento em nuvem
+9. Implantar circuitos dos sensores na estação solar (com os repetidores necessários)
+10. Rezar para tudo seguir funcionando.
 
 
 ## Na Estação Solar
