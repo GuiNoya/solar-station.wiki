@@ -76,3 +76,4 @@ O id deve ser único e o campo da regra é uma condição do formato "if... then
 Outras informações podem ser encontradas [aqui](http://pimatic.org/pages/config/).
 
 ## Banco de Dados
+O framework provê armazenamento dos dados em um banco de dados SQLite, MySQL e PostGreSQL. Por padrão, usa-se o módulo [sqlite3](https://www.npmjs.com/package/sqlite3).
