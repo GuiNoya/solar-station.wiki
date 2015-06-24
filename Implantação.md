@@ -16,6 +16,5 @@ Para transmitir os dados, é necessário conectar no Arduino, além do sensor, u
 Para o Pimatic, usou-se:
 * [Plugin do MySensors](http://pimatic.org/plugins/pimatic-mysensors/) (hoje, em versão Beta, para servir como controlador dos sensores)
 * [Plugin de informações do sistema](http://pimatic.org/plugins/pimatic-sysinfo/) (temperatura do Arduino, uso de memória, CPU)
-* [Plugin de frontend](http://pimatic.org/plugins/pimatic-mobile-frontend/), para prover uma interface JQuery.
 
 Nós códigos originais do MySensors, adicionou-se um identificador unico para cada (DHT 3, LDR 1, PIR 15), para o controlador no Pimatic gerenciá-los.
