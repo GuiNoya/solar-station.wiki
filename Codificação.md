@@ -17,7 +17,7 @@ Sessões no arquivo de configuração [config.json](../blob/master/Pimatic/confi
 }
 ```
 
-* Foram inseridos o [plugin do MySensors](http://pimatic.org/plugins/pimatic-mysensors/) (hoje, em versão Beta, para servir de controlador dos sensores), de [informações do sistema](http://pimatic.org/plugins/pimatic-sysinfo/) (temperatura do Arduino, uso de memória, CPU) e o [plugin de frontend](http://pimatic.org/plugins/pimatic-mobile-frontend/), para prover uma interface JQuery.
+* Plugins
 
 ```
 "plugins": [
