@@ -7,12 +7,10 @@ Os sensores usados atuam sobre plataformas de hardware aberto (Arduino, IDE 1.6.
 3. Testar (sensores e transmissão de dados)
 4. Configurar Raspberry Pi
 5. Instalar Pimatic e testar
-6. Configurar plugins e dispositivos no Pimatic
+6. Configurar Pimatic
 7. Ligar sensores e testar recebimento de dados pelo Pimatic
 8. Conectar com armazenamento em nuvem
 9. Implantar circuitos dos sensores na estação solar
-10. Rezar para tudo seguir funcionando.
-
 
 ## Na Estação Solar
 Para colocação dos sensores no ambiente em que se encontra a placa solar, é necessário uma estrutura que os proteja contra impactos, vento e chuva, mas que não afete as leituras nem a transmissão dos sinais. Uma boa opção é.......................
