@@ -1,6 +1,16 @@
 # Visão geral
 Os sensores usados atuam sobre plataformas de hardware aberto (Arduino, IDE 1.6.4). A comunicação sem fio foi implantada com a arquitetura aberta MySensors (1.4). A ferramenta de gerenciamento é o framework Pimatic (0.8.73), feito com o node.js (0.10.24) para o hardware Raspberry Pi (Raspbian 3.18).
 
+# Passo-a-passo Simplificado
+1. Montar circuitos físicos
+2. Subir códigos do MySensors para os Arduinos
+3. Testar os sensores e a transmissão de dados individualmente
+4. Configurar Raspberry Pi
+5. Instalar Pimatic e testar
+6. Configurar plugins e dispositivos no Pimatic
+7. Testar recebimento de dados pelo Pimatic
+
+
 ## Na Estação Solar
 Para colocação dos sensores no ambiente em que se encontra a placa solar, é necessário uma estrutura que os proteja contra impactos, vento e chuva, mas que não afete as leituras nem a transmissão dos sinais. Uma boa opção é.......................
 
