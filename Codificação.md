@@ -27,8 +27,7 @@ Sessões no arquivo de configuração [config.json](../blob/master/Pimatic/confi
       "protocols": "1.4.1",
       "driverOptions": { "serialDevice": "/dev/ttyACM0", "baudrate": 115200 }
     },
-    { "plugin": "sysinfo" },
-    { "plugin": "mobile-frontend" }
+    { "plugin": "sysinfo" }
 ],
 ```
 
