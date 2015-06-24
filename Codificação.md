@@ -39,7 +39,8 @@ Sessões no arquivo de configuração [config.json](../blob/master/Pimatic/confi
 ],
 ```
 
-* Os dispositivos usados (sensor de movimento, temperatura/umidade e luminosidade, e sistema) foram devidamente registrados e identificados:
+* Definição dos Dispositivos
+
 ```
 "devices": [
     {
