@@ -3,7 +3,7 @@
 ## Definição
 [Raspberry Pi](https://www.raspberrypi.org/) é uma família de computadores de placa única, do tamanho de um cartão de crédito, desenvolvidos no Reino Unido pela Raspberry Pi Foundation, sem fins lucrativos. Ele se conecta a um monitor, usa mouse e teclado USB, e é capaz de fazer tudo o que se esperaria de um computador, como navegar na internet, rodar vídeos e alterar arquivos de texto. As placas no entanto, não possuem unidades de armazenamento internas, como um disco rígido, mas oferecem entrada para cartões de memória SD/MMC.
 
-Os computadores são compatíveis com sistemas operacionais baseados em GNU/Linu, que serão instalados em um cartão de memória. A distribuição oficial para a família é a [Raspbian](https://www.raspbian.org/). 
+Os computadores são compatíveis com sistemas operacionais baseados em GNU/Linux, que são instalados em um cartão de memória a ser acoplado ao Raspberry. A distribuição oficial para a família é a [Raspbian](https://www.raspbian.org/). 
 
 ## História
 O principal objetivo do projeto é promover o ensino básico de computação e programação nas escolas, pois começou-se a notar o declínio no conhecimento e nas habilidades dos alunos que se inscreviam para cursos de Ciência da Computação nos anos 2000, com a popularização de computadores que não exigiam quase nenhum conhecimento para serem operados.
