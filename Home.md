@@ -27,10 +27,9 @@ Observe que um mesmo dispositivo pode ser utilizado para monitor, retransmitir, 
 # Método
 * [Implantação do sistema](Implantação)
 * [Montagem do hardware](Montagem do Hardware)
+* [Codificação](Codificação)
 * [Disponibilização dos dados em nuvem](Nuvem)
 
-# Resultados
-* [Codificação](Codificação)
-* [Uso como objeto de aprendizagem](IoT)
+# [Uso como objeto de aprendizagem](IoT)
 
 # Conclusões
