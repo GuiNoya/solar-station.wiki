@@ -1,6 +1,6 @@
 ## Definição
 
-O framework [Pimatic](http://www.pimatic.org/) é uma ferramenta de gerenciamento, desenvolvido com [node.js](http://nodejs.org/) para o hardware Raspberry Pi. Com ele, pode-se monitorar os sensores usados, por meio de diversos plugins, e armazenar seus dados.
+O framework [Pimatic](http://www.pimatic.org/) é uma ferramenta de gerenciamento, desenvolvido com [node.js](http://nodejs.org/) para o hardware Raspberry Pi. Com ele, pode-se monitorar os sensores usados por meio de diversos plugins, e armazenar seus dados.
 
 O gerenciador de pacotes oficial do node.js é o [NPM](https://www.npmjs.com/) (Node Package Manager - Gerenciador de Pacotes do Node). Além de um repositório online para projetos de código aberto usando node.js, o npm ajuda na instalação de pacotes e gerenciamento de depêndencias e versão.
 
