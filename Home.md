@@ -24,13 +24,10 @@ Observe que um mesmo dispositivo pode ser utilizado para monitor, retransmitir, 
 * [MySensors e bibliotecas para sensores](MySensors)
 * [Pimatic e plugins](Pimatic)
 
-
 # Método
-* [Montagem do hardware](Montagem do Hardware)
 * [Implantação do sistema](Implantação)
+* [Montagem do hardware](Montagem do Hardware)
 * [Disponibilização dos dados em nuvem](Nuvem)
-
-<!--(ações a serem realizadas/planejamento de IoT com Nimbits e IBM IoT Foundation)-->
 
 # Resultados
 * [Codificação](Codificação)
