@@ -5,11 +5,16 @@
 
 A ideia por trás da arquitetura é combinar a "Internet das Coisas" com o "Faça você mesmo" e criar o "[Internet das Suas Coisas](http://www.mysensors.org/about/iot)", na qual pode-se unir um Arduino, um pequeno rádio transceptor e gerar atuadores e sensores para ler e controlar "o mundo".
 
-A plataforma provê [exemplos](http://www.mysensors.org/build/) de como construir os sensores sem fio, a comunicação entre eles, plugins para [controladores](http://www.mysensors.org/controller/), informações sobre os componentes, [fórum](http://forum.mysensors.org/) para discussão, um guia de [compras](http://www.mysensors.org/store/) e, principalmente, as bibliotecas (de código aberto) para o Arduino.
+A plataforma provê [exemplos](http://www.mysensors.org/build/) de como construir os sensores sem fio, a comunicação entre eles, plugins para [controladores](http://www.mysensors.org/controller/), informações sobre os componentes, [fórum](http://forum.mysensors.org/) para discussão, um guia de [compras](http://www.mysensors.org/store/) e, principalmente, as bibliotecas para o Arduino.
 
 ## Bilioteca
 O primeiro passo é [baixar a biblioteca](http://www.mysensors.org/download/). É recomendado a versão estável mais recente.
 
+O arquivo reúne diversas bibliotecas de código aberto e as versões "MySensors" delas: com os códigos dos sensores/atuadores realizando transmissão dos dados por rede e usando métodos próprios (bibliotecas fundamentais) da plataforma.
+
 Para ver qual o diretório do Arduino Software para bibliotecas: Arquivo -> Preferências -> Local do Sketchbook. Ao extrair o zip, tudo que estiver dentro de Arduino-master/libraries deve ser colocado na pasta libraries que se encontra em tal diretório.
 
 Os códigos podem ser abertos na IDE indo em Arquivo -> Exemplos, selecionando a biblioteca e o _sketch_ desejados.
+
+### Bibliotecas Fundamentais
+Além das bibliotecas para sensores e atuadores no geral, há bibliotecas realmente do MySensors
