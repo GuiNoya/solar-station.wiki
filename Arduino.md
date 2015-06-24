@@ -1,7 +1,7 @@
 <p align="center"><img src="https://upload.wikimedia.org/wikipedia/commons/4/42/Arduino_Uno_logo.png"/></p>
 
 ## Definição
-[Arduino](http://www.arduino.cc/) é uma plataforma física, uma placa de desenvolvimento, de hardware e código aberto, que tem como base um microcontrolador (componente eletrônico de potência baixa, formado por processador, memória e dispositivos de entrada e saída, programável) Atmel AVR.
+[Arduino](http://www.arduino.cc/) é uma plataforma física, uma placa de desenvolvimento de hardware e código aberto, que tem como base um microcontrolador (componente eletrônico de potência baixa, formado por processador, memória e dispositivos de entrada e saída, programável) Atmel AVR.
 
 As unidades são compostas por pinos digitais e analógicos para entrada e saída de dados e entrada USB e/ou serial. Elas não possuem recursos de rede, mas podem ser combinadas com outros Arduinos, chamados de _shield_, que oferecem funcionalidades específicas, como rede.
 
@@ -32,7 +32,7 @@ void loop () {...}
 
 Na função _setup()_ inicia-se os periféricos, define-se os pinos usados e as configurações iniciais. A função _loop()_ contém o corpo do programa e será executada repetidamente, enquanto o Arduíno estiver ativo.
 
-Antes de subir o código para a placa, é bom verificar se o tipo correto de Arduino está selecionado: Ferramentas -> Placa. Além disso, é necessário que a porta correta esteja marcada: Ferramentas -> Porta.
+Antes de subir o código para a placa (Ctrl+U), é bom verificar se o tipo correto de Arduino está selecionado: Ferramentas -> Placa. Além disso, é necessário que a porta correta esteja marcada: Ferramentas -> Porta.
 
 ## Arduino Uno
 A versão usada no projeto foi o [Arduino Uno](http://www.arduino.cc/en/Main/ArduinoBoardUno), que roda no [Atmega328](http://www.atmel.com/Images/doc8161.pdf). Ele possui 14 pinos de entrada e saída digitais (com  6 provendo saídas PMW) e 6 pinos para entrada e saída de valores analógicos, uma porta USB, um cristal oscilador de 16MHz, uma entrada de alimentação (7-12V), uma conexão ICSP (protocolo para gravação de software no microcontrolador) e um botão de reset.
