@@ -41,7 +41,7 @@ Para ver se a instalação foi bem sucedida, no diretório do Pimatic (pimatic-a
 O servidor pode ser iniciado com: `sudo node_modules/pimatic/pimatic.js`
 
 ## Configuração
-O arquivo de configuração do Pimatic é no formato json e inclui 4 sessões básicas:
+O arquivo de configuração do Pimatic é no formato json e inclui 4 seções básicas:
 ```
 {
   "settings": { ... },
@@ -51,7 +51,7 @@ O arquivo de configuração do Pimatic é no formato json e inclui 4 sessões b�
 }
 ```
 
-Sessões:
+Seções:
 * Settings (Definições): Configuração para os servidores HTTP e HTTPS. Na configuração inicial, só o servidor HTTP está habilitado e configurado para rodar na porta 80. A senha e o nome de usuário devem estar corretos para autentificação (se esta estiver habilitada).
 * Plugins (Plugins): Forma ` { "plugin": "plugin-name"` }, onde _plugin-name_ é o nome e diretório do plugin a ser incluído no framework. Todos devem ser instalados no diretório _node_modules_, com o prefixo "pimatic-". [Plugins disponíveis](http://www.pimatic.org/pages/plugins/).
 * Devices (Dispositivos): Forma
@@ -73,7 +73,7 @@ O id deve ser único, o nome deve ser uma descrição significativa e o atributo
 ```
 O id deve ser único e o campo da regra é uma condição do formato "if... then..."
 
-Outras informações podem ser encontradas [aqui](http://pimatic.org/pages/config/).
+Outras informações sobre as seções podem ser encontradas [aqui](http://pimatic.org/pages/config/).
 
 ## Banco de Dados
 O framework provê armazenamento dos dados em um banco de dados SQLite, MySQL e PostGreSQL. Por padrão, usa-se o módulo [sqlite3](https://www.npmjs.com/package/sqlite3).
