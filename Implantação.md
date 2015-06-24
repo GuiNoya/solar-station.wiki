@@ -17,4 +17,4 @@ Para o Pimatic, usou-se:
 * [Plugin do MySensors](http://pimatic.org/plugins/pimatic-mysensors/) (hoje, em versão Beta, para servir como controlador dos sensores)
 * [Plugin de informações do sistema](http://pimatic.org/plugins/pimatic-sysinfo/) (temperatura do Arduino, uso de memória, CPU)
 
-Nós códigos originais do MySensors, adicionou-se um identificador unico para cada (DHT 3, LDR 1, PIR 15), para o controlador no Pimatic gerenciá-los.
+Aos códigos originais do MySensors, adicionou-se um identificador para cada sensor (DHT 3, LDR 1, PIR 15), para o controlador no Pimatic gerenciá-los.
