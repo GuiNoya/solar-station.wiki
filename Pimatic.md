@@ -71,6 +71,8 @@ O id deve ser único, o nome deve ser uma descrição significativa e o atributo
   "rule": "condição-rule"
 }
 ```
-O id deve ser úncio e o campo da regra é uma condição do formato "if... then..."
+O id deve ser único e o campo da regra é uma condição do formato "if... then..."
 
 Outras informações podem ser encontradas [aqui](http://pimatic.org/pages/config/).
+
+## Banco de Dados
