@@ -3,12 +3,13 @@ Os sensores usados atuam sobre plataformas de hardware aberto (Arduino, IDE 1.6.
 
 # Passo-a-passo Simplificado
 1. Montar circuitos físicos
-2. Subir códigos do MySensors para os Arduinos
-3. Testar os sensores e a transmissão de dados individualmente
+2. Subir códigos do MySensors para cada Arduino
+3. Testar (sensores e transmissão de dados)
 4. Configurar Raspberry Pi
 5. Instalar Pimatic e testar
 6. Configurar plugins e dispositivos no Pimatic
-7. Testar recebimento de dados pelo Pimatic
+7. Ligar sensores e testar recebimento de dados pelo Pimatic
+8. 
 
 
 ## Na Estação Solar
