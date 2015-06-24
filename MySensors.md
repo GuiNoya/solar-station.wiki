@@ -17,4 +17,7 @@ Para ver qual o diretório do Arduino Software para bibliotecas: Arquivo -> Pref
 Os códigos podem ser abertos na IDE indo em Arquivo -> Exemplos, selecionando a biblioteca e o _sketch_ desejados.
 
 ### Bibliotecas Fundamentais
-Além das bibliotecas para sensores e atuadores no geral, há bibliotecas realmente do MySensors
+Além das bibliotecas para sensores e atuadores no geral, há bibliotecas realmente do MySensors:
+* MySensor.h
+* MyMessage.h
+* MyGateway
