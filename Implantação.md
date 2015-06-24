@@ -8,9 +8,9 @@ Para colocação dos sensores no ambiente em que se encontra a placa solar, é n
 Pela distância entre a placa solar, onde os dados são emitidos, até onde eles são recebidos, pode ser necessário o uso de um transceptor nRF24L01+ (em um Arduino) atuando como repetidor. [Código do repetidor](https://github.com/GuiNoya/solar-station/wiki/Codifica%C3%A7%C3%A3o).
 
 ## Transmissão e Recepção
-Para receber os dados vindos dos sensores (ou de um repetidor), é necessário conectar um Gateway (Arduino + nRF24L01+ + Código de Gateway do MySensors) à Raspberry (via USB).
+Para receber os dados vindos dos sensores (ou de um repetidor), é necessário conectar um Gateway (Arduino com código do gateway do MySensors + nRF24L01+) à Raspberry (via USB).
 
-Para transmitir os dados lidos, é necessário conectar no Arduino, além do sensor, um tranceptor nRF24L01+. Os códigos do MySensors já vêm com os comandos para fazer essa transmissão.
+Para transmitir os dados lidos, é necessário conectar ao Arduino, além do sensor, também um tranceptor nRF24L01+. Os códigos do MySensors já vêm com os comandos para fazer essa transmissão.
 
 ## Plugins
 Para o Pimatic, usou-se:
