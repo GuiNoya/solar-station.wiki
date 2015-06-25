@@ -24,7 +24,7 @@ Além das bibliotecas para sensores e atuadores no geral, há bibliotecas realme
  * ms.sendSketchInfo():
  * ms.present():
  * ms.send():
- * ms.sleep():
+ * ms.sleep(): Cenários de espera mais comuns vem por padrão, mas o valor pode ser alterado como necessário.
 * MyMessage.h
  * MyMessage msg(sensor, tipo): o gateway é o destinatário padrão.
 * MyGateway.h
