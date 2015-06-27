@@ -71,7 +71,7 @@ UrlContainer INSTANCE_URL = UrlContainer.getInstance("cloud.nimbits.com");
 AccessToken API_KEY = AccessToken.getInstance("chave");
 ```
 
-Essas informações devem ser utilizadas para, de fato, conectar ao servidor. Para isso, o código seguinte mostra como criar uma instância de servidor (linha 1), criar o cliente para usar este servidor (linha 2), e logar na nuvem (linha 3).
+Essas informações devem ser utilizadas para, de fato, conectar ao servidor. O código seguinte mostra como criar uma instância de servidor (linha 1), criar o cliente para usar este servidor (linha 2), e logar na nuvem (linha 3).
 
 ```java
 Server cloudServer = ServerFactory.getInstance(INSTANCE_URL, EMAIL_ADDRESS, API_KEY);
@@ -81,7 +81,7 @@ User user = client.login();
 
 ### Pontos
 
-Para manipular pontos e seus dados é necessário utilizar o seu `Helper`, que pode ser obtido da seguinte forma:
+Para manipular pontos e seus dados é necessário utilizar o `Helper`, que pode ser obtido da seguinte forma:
 
 ```java
 PointHelper pointHelper = HelperFactory.getPointHelper(cloudServer);
@@ -103,13 +103,13 @@ client.recordSeries(p);
 
 ### Valores
 
-A mesma forma de manipular pontos, existe para valores, por meio de um `Helper`.
+A mesma forma de manipular ponto existe para valores: um `Helper`.
 
 ```java
 ValueHelper valueHelper = HelperFactory.getValueHelper(cloudServer);
 ```
 
-Com este é possível realizar operações como: gravar valor (linha 1), pegar valor atual de um ponto (linha 2), pegar todos valores de um ponto (linha 3).
+Com ele é possível realizar operações como: gravar valor (linha 1), pegar valor atual de um ponto (linha 2), pegar todos valores de um ponto (linha 3).
 
 ```java
 valueHelper.recordValues("ponto", dado); // Pode ser double ou Value
@@ -117,7 +117,7 @@ Value v = valueHelper.getValue("ponto");
 List<Value> values = valueHelper.getSeries("ponto");
 ```
 
-Também é possível criar valores instâncias de valores com:
+Também é possível criar instâncias de valores:
 
 ```java
 Value value = ValueFactory.createValueModel(valor, data);
@@ -125,14 +125,14 @@ Value value = ValueFactory.createValueModel(valor, data);
 
 Este método também aceita argumentos como `Value`, `double`, `Date` e outros.
 
-Um cliente já implementado, mas com funcionalidade limitadas pode ser visto em [NimbitsLimitedClient.java](../blob/master/NimbitsClientPimatic/src/main/java/com/gg/nimbitsclientpimatic/NimbitsLimitedClient.java)
+Um cliente já implementado, mas com funcionalidade limitadas, pode ser visto em [NimbitsLimitedClient.java](../blob/master/NimbitsClientPimatic/src/main/java/com/gg/nimbitsclientpimatic/NimbitsLimitedClient.java)
 
 ## Outro modo
 
-Também é possível comunicar com o Nimbits por meio do [MQTT](http://mqtt.org/), com a carga usando o formato [JSON](http://json.org/). Para isso é necessário um cliente MQTT, como o [mosquitto](http://mosquitto.org/) ou [outros](https://github.com/mqtt/mqtt.github.io/wiki/libraries). Para registrar dados faz a conexão e envia os dados e para receber dados, registra o cliente no servidor e escuta enquanto os dados são recebidos.
+Também é possível se comunicar com o Nimbits por meio do [MQTT](http://mqtt.org/), com a carga usando o formato [JSON](http://json.org/). Para isso, é necessário um cliente MQTT, como o [mosquitto](http://mosquitto.org/) ou [outros](https://github.com/mqtt/mqtt.github.io/wiki/libraries). Para registrar dados, é feita a conexão e envia-se os dados. Para receber dados, registra-se o cliente no servidor e escuta enquanto os dados são recebidos.
 
 Para realizar a conexão deve ser utilizado o [MQTT broker do Nimbits](http://nimbits.com/pages/server_docs/mqtt.html), conectando na URL "tcp://mqtt.nimbits.com:1883", e usando um tópico determinado por: `[id instância]/[email]/[nome ponto]/[chave]`. `id instância` é uma identificação da instância, `email` é o email de login, `nome ponto` é o nome do ponto ao que quer relacionar, e `chave` é o *token* de acesso definido na conta.
 
 Para escutar publicações não é necessário o campo `chave`.
 
-O conteúdo da mensagem (*Payload*) deve ter [algumas chaves](http://nimbits.com/pages/server_docs/mqtt.html), como por exemplo: "d" é o valor do ponto (numeral), "t" é o tempo em [unix time](https://pt.wikipedia.org/wiki/Era_Unix), "n" é um comentário para o valor, entre outros dados.
+O conteúdo da mensagem (*Payload*) deve ter [algumas chaves](http://nimbits.com/pages/server_docs/mqtt.html), como por exemplo: "d" é o valor do ponto (numeral), "t" é o tempo em [unix time](https://pt.wikipedia.org/wiki/Era_Unix) e "n" é um comentário para o valor.
