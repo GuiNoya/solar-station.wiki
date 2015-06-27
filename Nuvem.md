@@ -6,7 +6,7 @@ No cenário apresentado, para que esteja tudo funcionando, não é possível obt
 
 O banco de dados do pimatic, versão sqlite3, pode ser dado pelo seguinte diagrama:
 
-<p align="center"><img width="50%" height="50%" src="diagbd.png"/></p>
+<p align="center"><img src="diagbd.png"/></p>
 
 Nele, as tabelas tem as seguintes funções:
 * `deviceAttribute`: guarda as informações de um atributo de cada dispositivo (ex.: Umidade do DHT11, Temperatura do DHT11, Luz do LDR).
