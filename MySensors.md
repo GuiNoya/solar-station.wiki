@@ -17,11 +17,11 @@ Para ver qual o diretório do Arduino Software para bibliotecas: Arquivo -> Pref
 Os códigos podem ser abertos na IDE indo em Arquivo -> Exemplos, selecionando a biblioteca e o _sketch_ desejados.
 
 ### Bibliotecas Fundamentais
-Além das bibliotecas para sensores e atuadores no geral, há bibliotecas realmente do MySensors, que lida com roteamento da rede de rádio, retransmissão e identificação. Principais classes e métodos:
+Além das bibliotecas para sensores e atuadores no geral, há bibliotecas realmente do MySensors, que lida com roteamento da rede de rádio, retransmissão e identificação. Principais classes e métodos usados:
 * MySensor.h
  * Instanciação: MySensor ms;
- * ms.begin():
- * ms.sendSketchInfo():
+ * ms.begin(mensagem, NodeID): Inicializa a instância, identificando-a.
+ * ms.sendSketchInfo("nomeSensor", "versão"): manda as informações do sketch para o controlador.
  * ms.present():
  * ms.send():
  * ms.sleep(): Cenários de espera mais comuns vem por padrão, mas o valor pode ser alterado como necessário.
