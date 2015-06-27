@@ -20,9 +20,9 @@ O Nimbits inclui diversas ferramentas e utilidades, mas no caso, será explicado
 
 <p align="center"><img src="nimbits-main.png"/></p>
 
-A única coisa que é necessária ser feita no servidor é a criação do access token, para tal, selecione o item da sua conta, abra o menu de contexto (botão direito) e vá em "Create Access Token".
+A única coisa que é necessária ser feita no servidor é a criação do *access token*, para tal, selecione o item da sua conta (que tem o seu email), abra o menu de contexto (botão direito) e vá em "Create Access Token".
 
-Irá aparecer uma janela na qual é necessária informar o nome da chave (apenas para reconhecimento), o *token*, que será utilizado para o aplicativo realizar o acesso, o nível de permissão, que no caso será para ler/escrever em todos os pontos.
+Irá aparecer uma janela na qual é necessário informar o nome da chave (apenas para reconhecimento), o *token*, que será utilizado para o aplicativo realizar o acesso, e o nível de permissão, que no caso será para ler/escrever em todos os pontos.
 
 ### Estrutura do Projeto
 
