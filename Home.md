@@ -23,6 +23,7 @@ Observe que um mesmo dispositivo pode ser utilizado para monitor, retransmitir, 
 ## Software
 * [MySensors e bibliotecas para sensores](MySensors)
 * [Pimatic e plugins](Pimatic)
+* [Nimbits](Nimbits)
 
 # Método
 * [Implantação do sistema](Implantação)
