@@ -33,3 +33,36 @@ Além das bibliotecas para sensores e atuadores no geral, há bibliotecas realme
  * mg.begin(): Inicia instância.
  * mg.processRadioMessage(): Vê se uma mensagem foi recebida e a passa adiante. 
  * mg.parseAndSend(bufferComando): Extrai os dados de comando vindos por Serial e trata o comando.
+
+Estrutura básica dos códigos:
+```
+#include <SPI.h>
+#include <MySensor.h>  
+
+#define NODE_ID valor
+#define CHILD_ID valor
+#define SENSOR_PIN valor
+
+unsigned long SLEEP_TIME = 10000;
+
+MySensor gw;
+MyMessage msg(CHILD_ID, tipo);
+int ultimaLeitura;
+
+void setup()  
+{ 
+  gw.begin(NULL, NODE_ID);
+  gw.sendSketchInfo("Sensor 2", "1.0");
+  gw.present(CHILD_ID, tipo);
+}
+
+void loop()      
+{     
+  int leitura = LêDadosDoPinoDoSensor;
+  if (leitura != UltimaLeitura) {
+      gw.send(msg.set(leitura));
+      ultimaLeitura = leitura;
+  }
+  gw.sleep(SLEEP_TIME);
+}
+```
