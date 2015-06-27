@@ -26,4 +26,51 @@ Irá aparecer uma janela na qual é necessário informar o nome da chave (apenas
 
 ### Estrutura do Projeto
 
+A maneira mais fácil de utilizar o nimbits.io é utilizando o [maven](https://maven.apache.org/). Por facilidade e comodidade, pode ser utilizada a IDE [NetBeans](https://netbeans.org/) com o plugin para maven. Para criar um novo projeto deve-se selecionar uma aplicação java na pasta Maven, e então inserir as informações do projeto.
+
+Quando o projeto for criado, adicione no arquivo `pom.xml` as seguintes dependências:
+
+```xml
+<dependency>
+            <groupId>com.nimbits</groupId>
+            <artifactId>nimbits_model</artifactId>
+            <version>3.9.3-SNAPSHOT</version>
+            <scope>compile</scope>
+        </dependency>
+        <dependency>
+            <groupId>com.nimbits</groupId>
+            <artifactId>nimbits_io</artifactId>
+            <version>3.9.3-SNAPSHOT</version>
+            <scope>compile</scope>
+        </dependency>
+```
+
+O NetBeans irá então baixar os dados do repositório maven e adicioná-las ao projeto. Isso pode levar vários minutos, dependendo da velocidade da internet e computador disponível.
+
+Também é possível baixar as bibliotecas em `jar`, porém são necessárias várias bibliotecas e este método é desaconselhado.
+
+### Principais comandos
+
+#### Autenticação
+
+Para fazer a conexão com o servidor são necessários o endereço de email do usuário, o endereço do servidor, e a chave de acesso (*access token* configurado anteriormente), tais informação são obtidas da seguinte maneira.
+
+```java
+EmailAddress EMAIL_ADDRESS = CommonFactory.createEmailAddress("usuario@dominio.com.br");
+UrlContainer INSTANCE_URL = UrlContainer.getInstance("cloud.nimbits.com");
+AccessToken API_KEY = AccessToken.getInstance("chave");
+```
+
+Essas informações devem ser utilizadas para, de fato, conectar ao servidor. Para isso, o código seguinte mostra como criar uma instância de servidor (linha 1), criar o cliente para usar este servidor (linha 2), e logar na nuvem (linha 3).
+
+```java
+Server cloudServer = ServerFactory.getInstance(INSTANCE_URL, EMAIL_ADDRESS, API_KEY);
+NimbitsClient client = NimbitsClientFactory.getInstance(cloudServer);
+User user = client.login();
+```
+
+### Pontos
+
+### Valores
+
 <!--## IBM IoT Foundation-->
