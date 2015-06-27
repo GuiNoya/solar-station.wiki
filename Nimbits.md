@@ -26,21 +26,31 @@ Irá aparecer uma janela na qual é necessário informar o nome da chave (apenas
 
 A maneira mais fácil de utilizar o nimbits.io é utilizando o [maven](https://maven.apache.org/). Por facilidade e comodidade, pode ser utilizada a IDE [NetBeans](https://netbeans.org/) com o plugin para maven. Para criar um novo projeto deve-se selecionar uma aplicação java na pasta Maven, e então inserir as informações do projeto.
 
-Quando o projeto for criado, adicione no arquivo `pom.xml` as seguintes dependências:
+Quando o projeto for criado, adicione no arquivo `pom.xml` as seguintes dependências (entre a `dependencies`):
 
 ```xml
 <dependency>
-            <groupId>com.nimbits</groupId>
-            <artifactId>nimbits_model</artifactId>
-            <version>3.9.3-SNAPSHOT</version>
-            <scope>compile</scope>
-        </dependency>
-        <dependency>
-            <groupId>com.nimbits</groupId>
-            <artifactId>nimbits_io</artifactId>
-            <version>3.9.3-SNAPSHOT</version>
-            <scope>compile</scope>
-        </dependency>
+    <groupId>com.nimbits</groupId>
+    <artifactId>nimbits_model</artifactId>
+    <version>3.9.3-SNAPSHOT</version>
+    <scope>compile</scope>
+</dependency>
+<dependency>
+    <groupId>com.nimbits</groupId>
+    <artifactId>nimbits_io</artifactId>
+    <version>3.9.3-SNAPSHOT</version>
+    <scope>compile</scope>
+</dependency>
+```
+
+Adicione também o seguinte xml ao projeto (tag `project`):
+
+```xml
+<parent>
+    <groupId>org.sonatype.oss</groupId>
+    <artifactId>oss-parent</artifactId>
+    <version>7</version>
+</parent>
 ```
 
 O NetBeans irá então baixar os dados do repositório maven e adicioná-las ao projeto. Isso pode levar vários minutos, dependendo da velocidade da internet e computador disponível.
