@@ -107,4 +107,23 @@ Value v = valueHelper.getValue("ponto");
 List<Value> values = valueHelper.getSeries("ponto");
 ```
 
+Também é possível criar valores instâncias de valores com:
+
+```java
+Value value = ValueFactory.createValueModel(valor, data);
+```
+
+Este método também aceita argumentos como `Value`, `double`, `Date` e outros.
+
+
+### Outro modo
+
+Também é possível comunicar com o Nimbits por meio do [MQTT](http://mqtt.org/), com a carga usando o formato [JSON](http://json.org/). Para isso é necessário um cliente MQTT, como o [mosquitto](http://mosquitto.org/) ou [outros](https://github.com/mqtt/mqtt.github.io/wiki/libraries). Para registrar dados faz a conexão e envia os dados e para receber dados, registra o cliente no servidor e escuta enquanto os dados são recebidos.
+
+Para realizar a conexão deve ser utilizado o [MQTT broker do Nimbits](http://nimbits.com/pages/server_docs/mqtt.html), conectando na URL "tcp://mqtt.nimbits.com:1883", e usando um tópico determinado por: `[id instância]/[email]/[nome ponto]/[chave]`. `id instância` é uma identificação da instância, `email` é o email de login, `nome ponto` é o nome do ponto ao que quer relacionar, e `chave` é o *token* de acesso definido na conta.
+
+Para escutar publicações não é necessário o campo `chave`.
+
+O conteúdo da mensagem (*Payload*) deve ter [algumas chaves](http://nimbits.com/pages/server_docs/mqtt.html), como por exemplo: "d" é o valor do ponto (numeral), "t" é o tempo em [unix time](https://pt.wikipedia.org/wiki/Era_Unix), "n" é um comentário para o valor, entre outros dados.
+
 <!--## IBM IoT Foundation-->
