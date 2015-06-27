@@ -20,15 +20,16 @@ Os códigos podem ser abertos na IDE indo em Arquivo -> Exemplos, selecionando a
 Além das bibliotecas para sensores e atuadores no geral, há bibliotecas realmente do MySensors, que lida com roteamento da rede de rádio, retransmissão e identificação. Principais classes e métodos usados:
 * MySensor.h
  * Instanciação: MySensor ms;
- * ms.begin(mensagem, NodeID): Inicializa a instância, identificando-a.
- * ms.sendSketchInfo("nomeSensor", "versão"): manda as informações do sketch para o controlador.
- * ms.present():
- * ms.send():
- * ms.sleep(): Cenários de espera mais comuns vem por padrão, mas o valor pode ser alterado como necessário.
+ * ms.begin(mensagem, nodeID): Inicializa o nó, identificando-o.
+ * ms.sendSketchInfo("nome", "versão"): Manda as informações do sketch para o controlador.
+ * ms.present(sensorID, tipoSensor): Registra os sensores filhos daquele nó.
+ * ms.send(MyMessage mensagem): envia mensagem com os dados lidos.
+ * ms.sleep(tempo): Pausa (os cenários de espera mais comuns vem por padrão, mas o valor pode ser alterado como necessário).
 * MyMessage.h
- * MyMessage msg(sensor, tipo): o gateway é o destinatário padrão.
+ * MyMessage msg(SensorID, tipo): o gateway é o destinatário padrão.
+ * msg.set(valor): coloca o valor da leitura feita na mensagem.
 * MyGateway.h
  * Instanciação: MyGateway mg(PinoCE, PinoCS, TempoInclusão, PinoInclusão, PinoRX, PinoTX, PinoER);
- * mg.begin():
- * mg.processRadioMessage(): 
- * mg.parseAndSend():
+ * mg.begin(): Inicia instância.
+ * mg.processRadioMessage(): Vê se uma mensagem foi recebida e a passa adiante. 
+ * mg.parseAndSend(bufferComando): Extrai os dados de comando vindos por Serial e trata o comando.
