@@ -119,4 +119,4 @@ Arquivos utilizados para fazer a sincronização entre o pimatic e Nimbits:
 * [`Database.java`](../blob/master/NimbitsClientPimatic/src/main/java/com/gg/nimbitsclientpimatic/Database.java)
 * [`NimbitsClientPimatic.java`](../blob/master/NimbitsClientPimatic/src/main/java/com/gg/nimbitsclientpimatic/NimbitsClientPimatic.java)
 
-O projeto completo está no [repositório]((../tree/master/NimbitsClientPimatic)).
+O projeto completo está no [repositório](../tree/master/NimbitsClientPimatic).
