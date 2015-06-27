@@ -1,5 +1,7 @@
 <p align="center"><img width="10%" height="10%" src="http://www.nimbits.com/assets/img/logohigh512.png"/></p>
 
+## Definição
+
 [Nimbits](http://www.nimbits.com/) é um serviço de registro de dados e uma plataforma baseada em regras para conexão de pessoas, sensores e softwares à nuvem.
 
 O [Nimbits Server](http://www.nimbits.com/download.jsp) provê uma plataforma que pode ser mantida localmente e em sistemas distribuídos. Ele processa dados e executa as regras definidas (cálculo, estatísticas, alertas, mensagens, etc) com base nas informações e, principalmente, envia dados para a nuvem. 
@@ -8,7 +10,7 @@ O Nimbits fornece uma instância pública do servidor, a [Nimbits Public Cloud](
 
 Para auxiliar o desenvolvimento de aplicações que usem o Nimbits Server como backend, o serviço oferece uma biblioteca Java de código aberto: [Nimbits.io](http://www.nimbits.com/howto_nimbits_io.jsp).
 
-### Configuração
+## Configuração
 
 O Nimbits inclui diversas ferramentas e utilidades, mas será explicado apenas o necessário. As denominações que serão usadas são:
 
@@ -22,7 +24,7 @@ A única coisa a ser feita no servidor é a criação do *access token*. Para is
 
 Irá aparecer uma janela na qual é necessário informar o nome da chave (apenas para reconhecimento), o *token*, que será utilizado para o aplicativo realizar o acesso, e o nível de permissão, que no caso é para ler/escrever em todos os pontos.
 
-### Estrutura do Projeto
+## Estrutura do Projeto
 
 A maneira mais fácil de utilizar o nimbits.io é com o [maven](https://maven.apache.org/). Por facilidade e comodidade, pode ser utilizada a IDE [NetBeans](https://netbeans.org/) com o plugin para maven. Para criar um novo projeto nela, deve-se selecionar uma aplicação java na pasta Maven, e então inserir as informações do projeto.
 
@@ -43,7 +45,7 @@ Quando o projeto for criado, adiciona-se no arquivo `pom.xml` as seguintes depen
 </dependency>
 ```
 
-Adicione também o seguinte xml ao projeto (*tag* `project`):
+Adiciona-se também o seguinte xml ao projeto (*tag* `project`):
 
 ```xml
 <parent>
@@ -53,13 +55,13 @@ Adicione também o seguinte xml ao projeto (*tag* `project`):
 </parent>
 ```
 
-O NetBeans irá então baixar os dados do repositório maven e adicioná-las ao projeto. Isso pode levar vários minutos, dependendo da velocidade da internet e computador disponível.
+O NetBeans irá então baixar os dados do repositório maven e adicioná-los ao projeto. Isso pode levar vários minutos, dependendo da velocidade da internet e do computador.
 
-Também é possível baixar as bibliotecas em `jar`, porém são necessárias várias bibliotecas e este método é desaconselhado.
+Também é possível baixar as bibliotecas em `jar`, porém são necessárias várias bibliotecas, então este método é desaconselhado.
 
-### Principais comandos
+## Principais comandos
 
-#### Autenticação
+### Autenticação
 
 Para fazer a conexão com o servidor são necessários o endereço de email do usuário, o endereço do servidor, e a chave de acesso (*access token* configurado anteriormente), tais informação são obtidas da seguinte maneira.
 
@@ -125,7 +127,7 @@ Este método também aceita argumentos como `Value`, `double`, `Date` e outros.
 
 Um cliente já implementado, mas com funcionalidade limitadas pode ser visto em [NimbitsLimitedClient.java](../blob/master/NimbitsClientPimatic/src/main/java/com/gg/nimbitsclientpimatic/NimbitsLimitedClient.java)
 
-### Outro modo
+## Outro modo
 
 Também é possível comunicar com o Nimbits por meio do [MQTT](http://mqtt.org/), com a carga usando o formato [JSON](http://json.org/). Para isso é necessário um cliente MQTT, como o [mosquitto](http://mosquitto.org/) ou [outros](https://github.com/mqtt/mqtt.github.io/wiki/libraries). Para registrar dados faz a conexão e envia os dados e para receber dados, registra o cliente no servidor e escuta enquanto os dados são recebidos.
 
