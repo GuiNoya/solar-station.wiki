@@ -115,6 +115,7 @@ Value value = ValueFactory.createValueModel(valor, data);
 
 Este método também aceita argumentos como `Value`, `double`, `Date` e outros.
 
+Um cliente já implementado, mas com funcionalidade limitadas pode ser visto em [NimbitsLimitedClient.java](../blob/master/NimbitsClientPimatic/src/main/java/com/gg/nimbitsclientpimatic/NimbitsLimitedClient.java)
 
 ### Outro modo
 
