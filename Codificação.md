@@ -111,3 +111,12 @@ Sessões no arquivo de configuração [config.json](../blob/master/Pimatic/confi
 ```
 
 ## Nuvem
+
+Arquivos utilizados para fazer a sincronização entre o pimatic e Nimbits:
+
+* [`pom.xml`](../blob/master/NimbitsClientPimatic/pom.xml)
+* [`NimbitsLimitedClient.java`](../blob/master/NimbitsClientPimatic/src/main/java/com/gg/nimbitsclientpimatic/NimbitsLimitedClient.java)
+* [`Database.java`](../blob/master/NimbitsClientPimatic/src/main/java/com/gg/nimbitsclientpimatic/Database.java)
+* [`NimbitsClientPimatic.java`](../blob/master/NimbitsClientPimatic/src/main/java/com/gg/nimbitsclientpimatic/NimbitsClientPimatic.java)
+
+O projeto completo está no [repositório]((../tree/master/NimbitsClientPimatic)).
