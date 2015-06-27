@@ -23,11 +23,11 @@ Além das bibliotecas para sensores e atuadores no geral, há bibliotecas realme
  * ms.begin(mensagem, nodeID): Inicializa o nó, identificando-o.
  * ms.sendSketchInfo("nome", "versão"): Manda as informações do sketch para o controlador.
  * ms.present(sensorID, tipoSensor): Registra os sensores filhos daquele nó.
- * ms.send(MyMessage mensagem): envia mensagem com os dados lidos.
+ * ms.send(MyMessage mensagem): Envia mensagem com os dados lidos.
  * ms.sleep(tempo): Pausa (os cenários de espera mais comuns vem por padrão, mas o valor pode ser alterado como necessário).
 * MyMessage.h
- * MyMessage msg(SensorID, tipo): o gateway é o destinatário padrão.
- * msg.set(valor): coloca o valor da leitura feita na mensagem.
+ * MyMessage msg(SensorID, tipo): Instancia uma mensagem (gateway é o destinatário padrão).
+ * msg.set(valor): Insere na mensagem o valor da leitura feita.
 * MyGateway.h
  * Instanciação: MyGateway mg(PinoCE, PinoCS, TempoInclusão, PinoInclusão, PinoRX, PinoTX, PinoER);
  * mg.begin(): Inicia instância.
