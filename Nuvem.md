@@ -18,7 +18,7 @@ O Nimbits inclui diversas ferramentas e utilidades, mas no caso, será explicado
 * *Access Token*: Uma chave de acesso para que aplicativos terceiros consigam utilizar a conta.
 * *Folders*: Pastas que armazenam *data points*, *access tokens*, cálculos, alertas e outros, são utilizadas para organizar os itens.
 
-<p align="center"><img width="40%" height="40%" src="nimbits-main.png"/></p>
+<p align="center"><img src="nimbits-main.png"/></p>
 
 A única coisa que é necessária ser feita no servidor é a criação do access token, para tal, selecione o item da sua conta, abra o menu de contexto (botão direito) e vá em "Create Access Token".
 
