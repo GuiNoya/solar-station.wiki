@@ -71,4 +71,4 @@ Com as informações passadas aqui e na [explicação do Nimbits](Nimbits) é po
 
 Apenas é necessário fazer um loop que fica sincronizando os dados, e indicar quais sensores e atributos devem ser sincronizados.
 
-O código completo de um cliente que faz essa sincronização está disponível [Codificação](Codificação).
+O código completo de um cliente que faz essa sincronização está disponível [Codificação](Codificação#nuvem).
