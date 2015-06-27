@@ -21,7 +21,7 @@ A IDE pode ser baixada no [site oficial](http://www.arduino.cc/en/Main/Software)
 
 Enquanto que os códigos são escritos em C e C++, o ambiente é escrito em Java e deriva da IDE dos projetos Processing e Wiring.
 
-Os códigos (_sketches_) possuem a estrutura:  
+Os arquivos salvos são do tipo `.ino` e os códigos (_sketches_) possuem a estrutura:  
 ```C
 #includes    
 //declaração de variáveis  
