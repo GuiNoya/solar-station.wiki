@@ -78,5 +78,23 @@ Outras informações sobre as seções podem ser encontradas [aqui](http://pimat
 ## Banco de Dados
 O framework provê armazenamento dos dados em um banco de dados SQLite, MySQL e PostGreSQL. Por padrão, usa-se o módulo [sqlite3](https://www.npmjs.com/package/sqlite3).
 
+O banco de dados, versão sqlite3, pode ser dado pelo seguinte diagrama:
+
+<p align="center"><img src="diagbd.png"/></p>
+
+Nele, as tabelas têm as seguintes funções:
+* `deviceAttribute`: guarda as informações de um atributo de cada dispositivo (ex.: Umidade do DHT11, Temperatura do DHT11, Luz do LDR).
+* `attributeValueNumber`: guarda os dados de cada `deviceAttibute`, se for numérico.
+* `attributeValueString`: guarda os dados de cada `deviceAttribute`, se for do tipo texto.
+* `message`: guarda as mensagens produzidas pelo Pimatic.
+
+Para capturar as informação de um ou mais sensores, apenas as tabelas de `deviceAttribute` e `attributeValue` (Number e String), são necessárias. A ideia é pegar o id de um sensor e um atributo, e pegar as informações correspondentes na tabela `attributeValue`. Exemplo em SQL:
+
+```sql
+SELECT attr.time, attr.value
+FROM attributeValueNumber attr, deviceAttribute da
+WHERE da.deviceId = "DHT11" AND da.attributeName = "humidity" AND attr.deviceAttributeId = da.id;
+```
+
 ## Acesso à Interface
 Depois do framework ser iniciado, sua interface gráfica pode ser acessada em um navegador por meio do IP atribuído ao Arduíno, pela porta configurada no servidor.
