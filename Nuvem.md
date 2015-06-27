@@ -71,6 +71,40 @@ User user = client.login();
 
 ### Pontos
 
+Para manipular pontos e seus dados é necessário utilizar o seu `Helper`, que pode ser obtido da seguinte forma:
+
+```java
+PointHelper pointHelper = HelperFactory.getPointHelper(cloudServer);
+```
+
+Com o `Helper`, é possível fazer algumas ações: pegar ponto (linha 1), verificar se um ponto existe (linha 2), criar ponto (linha 3), excluir ponto (linha 4), pegar o dado atual (linha 5), pegar todos os dados (linha 6), e adicionar dados (*Values*) (linha 7 e 8)
+
+```java
+Point p = pointHelper.getPoint("ponto");
+pointHelper.pointExists("ponto");
+pointHelper.createPoint("novo ponto", "descrição");
+pointHelper.deleteEntity(p);
+Value v = p.getValue();
+Value vs = p.getValues();
+p.setValue(value); //value é um Value
+p.setValues(values); // values é um List<Value>
+client.recordSeries(p);
+```
+
 ### Valores
+
+A mesma forma de manipular pontos, existe para valores, por meio de um `Helper`.
+
+```java
+ValueHelper valueHelper = HelperFactory.getValueHelper(cloudServer);
+```
+
+Com este é possível realizar operações como: gravar valor (linha 1), pegar valor atual de um ponto (linha 2), pegar todos valores de um ponto (linha 3).
+
+```java
+valueHelper.recordValues("ponto", dado); // Pode ser double ou Value
+Value v = valueHelper.getValue("ponto");
+List<Value> values = valueHelper.getSeries("ponto");
+```
 
 <!--## IBM IoT Foundation-->
