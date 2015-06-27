@@ -10,5 +10,24 @@ O Nimbits fornece uma instância pública do servidor, a [Nimbits Public Cloud](
 
 Para auxiliar o desenvolvimento de aplicações que usem o Nimbits Server como backend, o serviço oferece uma biblioteca Java de código aberto: [Nimbits.io](http://www.nimbits.com/howto_nimbits_io.jsp).
 
+### Configuração
+
+O Nimbits inclui diversas ferramentas e utilidades, mas no caso, será explicado apenas o necessário. As denominações que serão usadas do Nimbits são:
+
+* *Data point*: um ponto que irá armazenar dados (*values*), seria um sensor.
+* *Access Token*: Uma chave de acesso para que aplicativos terceiros consigam utilizar a conta.
+* *Folders*: Pastas que armazenam *data points*, *access tokens*, cálculos, alertas e outros, são utilizadas para organizar os itens.
+
+<p align="center"><img width="40%" height="40%" src="main.png"/></p>
+
+A única coisa que é necessária ser feita no servidor é a criação do access token, para tal, selecione o item da sua conta, abra o menu de contexto (botão direito) e vá em "Create Access Token".
+
+<p align="center"><img width="40%" height="40%" src="accesstoken1.png"/></p>
+
+Irá aparecer uma janela na qual é necessária informar o nome da chave (apenas para reconhecimento), o *token*, que será utilizado para o aplicativo realizar o acesso, o nível de permissão, que no caso será para ler/escrever em todos os pontos.
+
+<p align="center"><img width="40%" height="40%" src="accesstoken2.png"/></p>
+
+### Estrutura do Projeto
 
 <!--## IBM IoT Foundation-->
