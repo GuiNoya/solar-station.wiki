@@ -6,17 +6,17 @@
 
 O [Nimbits Server](http://www.nimbits.com/download.jsp) provê uma plataforma que pode ser mantida localmente e em sistemas distribuídos. Ele processa dados e executa as regras definidas (cálculo, estatísticas, alertas, mensagens, etc) com base nas informações e, sobretudo, envia dados para a nuvem. 
 
-O Nimbits fornece uma instância pública do servidor, a [Nimbits Public Cloud](http://cloud.nimbits.com/), na qual não é necessária a instalação do servidor localmente. Essa nuvem pública pode ser acessada com uma conta do Google ou se registrando no site.
+O Nimbits fornece uma instância pública do servidor, a [Nimbits Public Cloud](http://cloud.nimbits.com/). Com ela, não é necessária a instalação do servidor localmente. Essa nuvem pública pode ser acessada com uma conta do Google ou se registrando no site.
 
 Para auxiliar o desenvolvimento de aplicações que usem o Nimbits Server como backend, o serviço oferece uma biblioteca Java de código aberto: [Nimbits.io](http://www.nimbits.com/howto_nimbits_io.jsp).
 
 ### Configuração
 
-O Nimbits inclui diversas ferramentas e utilidades, mas no caso, será explicado apenas o necessário. As denominações que serão usadas do Nimbits são:
+O Nimbits inclui diversas ferramentas e utilidades, mas será explicado apenas o necessário. As denominações que serão usadas são:
 
 * *Data point*: um ponto que irá armazenar dados (*values*), seria um sensor.
 * *Access Token*: Uma chave de acesso para que aplicativos terceiros consigam utilizar a conta.
-* *Folders*: Pastas que armazenam *data points*, *access tokens*, cálculos, alertas e outros, são utilizadas para organizar os itens.
+* *Folders*: Pastas que armazenam *data points*, *access tokens*, cálculos, alertas e outros; utilizadas para organizar os itens.
 
 <p align="center"><img src="nimbits-main.png"/></p>
 
