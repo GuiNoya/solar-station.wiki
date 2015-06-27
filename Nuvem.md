@@ -37,3 +37,38 @@ Para utilizar o sqlite em Java, é necessário ter a sua biblioteca incluída no
     <version>3.8.10.1</version>
 </dependency>
 ```
+
+Para fazer a conexão com o banco de dados, usa-se um trecho parecido com o seguinte:
+
+```java
+Connection c;
+try {
+    String DB_LOCATION = "/home/pi/pimatic-app/pimatic-database.sqlite";
+    Class.forName("org.sqlite.JDBC");
+    c = DriverManager.getConnection("jdbc:sqlite:" + DB_LOCATION);
+    c.setAutoCommit(false);
+} catch (ClassNotFoundException | SQLException e) {
+    System.err.println(e.getClass().getName() + ": " + e.getMessage());
+    System.exit(0);
+}
+```
+
+O execução de comando utiliza a interface padrão em java, contendo `Statement` e executando o sql.
+
+```java
+String sql = "...";
+Statement statement = c.createStatement();
+statement.executeQuery(sql); // Para executar uma Query (retorna um ResultSet)
+statement.executeUpdate(sql); // Executa uma atualização
+statement.execute(sql); // Executa qualquer comando
+```
+
+Uma classe que realiza essas tarefas está feita [aqui](../blob/master/NimbitsClientPimatic/src/main/java/com/gg/nimbitsclientpimatic/Database.java).
+
+## Juntando tudo
+
+Com as informações passadas aqui e na [explicação do Nimbits](Nimbits) é possível fazer um cliente simples para sincronizar os dados do pimatic com o Nimbits. Lembrando que os dados no Nimbits são únicos, portanto se foram adicionados novamente, nada será alterado.
+
+Apenas é necessário fazer um loop que fica sincronizando os dados, e indicar quais sensores e atributos devem ser sincronizados.
+
+O código completo de um cliente que faz essa sincronização está disponível [aqui](../tree/master/NimbitsClientPimatic).
