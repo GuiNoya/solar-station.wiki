@@ -26,7 +26,7 @@ Irá aparecer uma janela na qual é necessário informar o nome da chave (apenas
 
 A maneira mais fácil de utilizar o nimbits.io é utilizando o [maven](https://maven.apache.org/). Por facilidade e comodidade, pode ser utilizada a IDE [NetBeans](https://netbeans.org/) com o plugin para maven. Para criar um novo projeto deve-se selecionar uma aplicação java na pasta Maven, e então inserir as informações do projeto.
 
-Quando o projeto for criado, adicione no arquivo `pom.xml` as seguintes dependências (entre a `dependencies`):
+Quando o projeto for criado, adicione no arquivo `pom.xml` as seguintes dependências (*tag* `dependencies`):
 
 ```xml
 <dependency>
@@ -43,7 +43,7 @@ Quando o projeto for criado, adicione no arquivo `pom.xml` as seguintes dependê
 </dependency>
 ```
 
-Adicione também o seguinte xml ao projeto (tag `project`):
+Adicione também o seguinte xml ao projeto (*tag* `project`):
 
 ```xml
 <parent>
