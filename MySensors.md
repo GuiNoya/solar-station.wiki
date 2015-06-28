@@ -24,7 +24,7 @@ Além das bibliotecas para sensores e atuadores no geral, há bibliotecas realme
  * ms.sendSketchInfo("nome", "versão"): Manda as informações do sketch para o controlador.
  * ms.present(sensorID, tipoSensor): Registra os sensores filhos daquele nó.
  * ms.send(MyMessage mensagem): Envia mensagem com os dados lidos.
- * ms.sleep(tempo): Pausa (os cenários de espera mais comuns vem por padrão, mas o valor pode ser alterado como necessário).
+ * ms.sleep(tempo): Pausa por um período de tempo.
 * MyMessage.h
  * MyMessage msg(SensorID, tipo): Instancia uma mensagem (gateway é o destinatário padrão).
  * msg.set(valor): Insere na mensagem o valor da leitura feita.
@@ -45,24 +45,26 @@ Estrutura básica dos códigos:
 
 unsigned long SLEEP_TIME = 10000;
 
-MySensor gw;
+MySensor ms;
 MyMessage msg(CHILD_ID, tipo);
 int ultimaLeitura;
 
 void setup()  
 { 
-  gw.begin(NULL, NODE_ID);
-  gw.sendSketchInfo("Sensor 2", "1.0");
-  gw.present(CHILD_ID, tipo);
+  ms.begin(NULL, NODE_ID);
+  ms.sendSketchInfo("Sensor 2", "1.0");
+  ms.present(CHILD_ID, tipo);
 }
 
 void loop()      
 {     
   int leitura = LêDadosDoPinoDoSensor;
   if (leitura != UltimaLeitura) {
-      gw.send(msg.set(leitura));
+      ms.send(msg.set(leitura));
       ultimaLeitura = leitura;
   }
-  gw.sleep(SLEEP_TIME);
+  ms.sleep(SLEEP_TIME);
 }
 ```
+
+As chamadas de sleep implementam os cenários de espera mais comuns por padrão, mas o valor pode ser alterado como necessário. A ideia de "colocar para dormir" é, inicialmente, ajudar a poupar bateria, caso seja essa a alimentação do circuito. Além disso, cria uma regularidade nas leituras e evita _overhead_ no gateway.
