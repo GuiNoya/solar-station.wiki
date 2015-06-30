@@ -78,6 +78,25 @@ Outras informações sobre as seções podem ser encontradas [aqui](http://pimat
 ## Banco de Dados
 O framework provê armazenamento dos dados em um banco de dados SQLite, MySQL e PostGreSQL. Por padrão, usa-se o módulo [sqlite3](https://www.npmjs.com/package/sqlite3).
 
+Para fazer o *flush* para o banco de dados, o Pimatic usa uma configuração, o `diskSyncInterval`. Por padrão, ele faz essa operação a cada 4 horas, mas pode ser alterado em:
+
+```
+{
+"settings": {
+  [...]
+   "database": {
+     "client": "sqlite3",
+     "connection": {
+       "filename": "pimatic-database.sqlite"
+     },
+     "deleteExpiredInterval": "2h",
+     "diskSyncInterval": "4h",
+     [...]
+ }
+ [...]
+}
+```
+
 O banco de dados, versão sqlite3, pode ser dado pelo seguinte diagrama:
 
 <p align="center"><img src="diagbd.png"/></p>
