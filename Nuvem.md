@@ -12,7 +12,7 @@ Para utilizar o sqlite em Java, é necessário ter a sua biblioteca incluída no
 </dependency>
 ```
 
-Para fazer a conexão com o banco de dados do Pimatic, usa-se um código parecido com o seguinte:
+Para fazer a conexão com o banco de dados do Pimatic, o código básico seria:
 
 ```java
 Connection c;
