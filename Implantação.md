@@ -13,7 +13,7 @@ Os sensores usados atuam sobre plataformas de hardware aberto (Arduino, IDE 1.6.
 9. Implantar circuitos dos sensores na estação solar
 
 ## Na Estação Solar
-Para colocação dos sensores no ambiente em que se encontra a placa solar, é necessário uma estrutura que os proteja contra impactos, vento e chuva, mas que não afete as leituras nem a transmissão dos sinais. Uma boa opção é.......................
+Para colocação dos sensores no ambiente em que se encontra a placa solar, é necessário uma estrutura que os proteja contra impactos, vento e chuva, mas que não afete as leituras nem a transmissão dos sinais.
 
 ## Repetidor
 Pela distância entre a placa solar, onde os dados são emitidos, até onde eles são recebidos, pode ser necessário o uso de um transceptor nRF24L01+ (em um Arduino) atuando como repetidor. [Código do repetidor](https://github.com/GuiNoya/solar-station/wiki/Codifica%C3%A7%C3%A3o).
