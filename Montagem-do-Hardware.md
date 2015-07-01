@@ -21,11 +21,11 @@ Respeitando a interface SPI, as conexões foram feitas da forma:
 <p align="center"><img src="Wireless.jpg"/></p>
 
 ## DHT11
-O pino do sinal foi conectado ao pino 3 da placa.
+O pino do sinal foi conectado ao pino 4 da placa.
 <p align="center"><img src="DHT.png"/></p>
 
 ## HC SR501
-O pino do sinal foi conectado ao pino 4 da placa.
+O pino do sinal foi conectado ao pino 3 da placa.
 <p align="center"><img src="PIR.png"/></p>
 
 ## LDR
