@@ -11,7 +11,7 @@ O principal objetivo do projeto é promover o ensino básico de computação e p
 Os primeiros protótipos surgiram em 2006. O grupo conseguiu que a Broadcom fornecesse o SoC principal por um preço bem abaixo do mercado, US$ 15. No total, como os demais componentes também são de baixo custo, a fundação conseguiu vender cada placa por apenas US$ 35 (Modelo B). Outros modelos surgiram, com mais ou menos componentes, mas o preço nunca passou desse valor. A placa mais barata, do modelo A+ (o hardware do modelo A é mais simples), pode ser encontrada por US$ 20.
 
 ## Raspberry Pi 1 Modelo B
-Essa versão tem duas portas USB, 512Mb de RAM e uma porta Ethernet de 100Mb, além da saída de áudio, de vídeo, Broadcom BCM2835, CPU ARM1176JZF-S de 700MHz, porta micro USB para alimentação, saída HDMI e pinos GPIO (Entrada/Saída de propósito geral), como os modelos A.
+A versão usada tem duas portas USB, 512Mb de RAM e uma porta Ethernet de 100Mb, além da saída de áudio, de vídeo, Broadcom BCM2835, CPU ARM1176JZF-S de 700MHz, porta micro USB para alimentação, saída HDMI e pinos GPIO (Entrada/Saída de propósito geral), como os modelos A.
 
 <p align="center"><img height="60%" width="60%" src="https://upload.wikimedia.org/wikipedia/commons/8/84/Raspberry_Pi_Model_B_Rev._2_%28rotated_cropped%29.jpg"/></p>
 
