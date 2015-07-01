@@ -41,4 +41,4 @@ A versão usada no projeto foi o [Arduino Uno](http://www.arduino.cc/en/Main/Ard
 
 A placa pode ser alimentada pela porta USB, por uma fonte (bateria ou transformador) ou pelo conjunto de pinos de alimentação presentes nela: pino VIN (entrada ou saída de tensão), pinos terra (fechamento dos circuitos), e dois pinos de saída, um de 5V e um de 3,3V.
 
-<p align="center"><img src="http://upload.wikimedia.org/wikipedia/commons/3/38/Arduino_Uno_-_R3.jpg"/></p>
+<p align="center"><img width="50%" height="50%" src="http://upload.wikimedia.org/wikipedia/commons/3/38/Arduino_Uno_-_R3.jpg"/></p>
