@@ -8,7 +8,7 @@ O [Nimbits Server](http://www.nimbits.com/download.jsp) provê uma plataforma qu
 
 O Nimbits fornece uma instância pública do servidor, a [Nimbits Public Cloud](http://cloud.nimbits.com/). Com ela, não é necessária a instalação do servidor localmente. Essa nuvem pública pode ser acessada com uma conta do Google ou se registrando no site.
 
-Para auxiliar o desenvolvimento de aplicações que usem o Nimbits Server como backend, o serviço oferece uma biblioteca Java de código aberto: [Nimbits.io](http://www.nimbits.com/howto_nimbits_io.jsp).
+Para auxiliar o desenvolvimento de aplicações que usem o Nimbits Server como _backend_, o serviço oferece uma biblioteca Java de código aberto: [Nimbits.io](http://www.nimbits.com/howto_nimbits_io.jsp).
 
 ## Configuração
 
