@@ -1,4 +1,4 @@
-<p align="center"><img height="10%" width="10%" src="https://upload.wikimedia.org/wikipedia/en/thumb/c/cb/Raspberry_Pi_Logo.svg/512px-Raspberry_Pi_Logo.svg.png"/></p>
+<p align="center"><img height="20%" width="20%" src="https://upload.wikimedia.org/wikipedia/en/thumb/c/cb/Raspberry_Pi_Logo.svg/512px-Raspberry_Pi_Logo.svg.png"/></p>
 
 ## Definição
 [Raspberry Pi](https://www.raspberrypi.org/) é uma família de computadores de placa única, do tamanho de um cartão de crédito, desenvolvidos no Reino Unido pela Raspberry Pi Foundation, sem fins lucrativos. Ele se conecta a um monitor, usa mouse e teclado USB, e é capaz de fazer tudo o que se esperaria de um computador, como navegar na internet, rodar vídeos e alterar arquivos de texto. As placas no entanto, não possuem unidades de armazenamento internas, como um disco rígido, mas oferecem entrada para cartões de memória SD/MMC.
