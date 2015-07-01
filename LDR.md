@@ -6,6 +6,6 @@ O [LDR](http://kennarar.vma.is/thor/v2011/vgr402/ldr.pdf) (Resistor Dependente d
 
 ## Pinagem
 
-São apenas 2 pinos, um ligado é ligado diretamente em 5V e no outro liga-se um resistor (10KΩ), que fará a ligação ao terra e a adequação do sinal, como mostrado no esquemático a seguir:
+São apenas 2 pinos, um ligado diretamente em 5V e ao outro liga-se um resistor (10KΩ), que fará a ligação ao terra e a adequação do sinal, como mostrado no esquemático a seguir:
 
 <p align="center"><img src="sketch_ldr.png"/></p>
