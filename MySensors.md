@@ -10,7 +10,7 @@ A plataforma provê [exemplos](http://www.mysensors.org/build/) de como construi
 ## Bilioteca
 O primeiro passo é [baixar a biblioteca](http://www.mysensors.org/download/). É recomendado a versão estável mais recente.
 
-O arquivo reúne diversas bibliotecas de código aberto e as versões "MySensors" delas: com os códigos dos sensores/atuadores realizando transmissão dos dados por rede e usando métodos próprios (bibliotecas fundamentais) da plataforma.
+O arquivo reúne diversas bibliotecas de código aberto e as versões "MySensors" delas, nas quais os códigos dos sensores/atuadores realizando transmissão dos dados por rede e usando métodos próprios (bibliotecas fundamentais) da plataforma.
 
 Para ver qual o diretório do Arduino Software para bibliotecas: Arquivo -> Preferências -> Local do Sketchbook. Ao extrair o zip, tudo que estiver dentro de Arduino-master/libraries deve ser colocado na pasta libraries que se encontra em tal diretório.
 
