@@ -41,7 +41,7 @@ Para ver se a instalação foi bem sucedida, no diretório do Pimatic (pimatic-a
 O servidor pode ser iniciado com: `sudo node_modules/pimatic/pimatic.js`
 
 ## Configuração
-O arquivo de configuração do Pimatic é no formato json e inclui 4 seções básicas:
+O arquivo de configuração do Pimatic é no formato JSON e inclui 4 seções básicas:
 ```
 {
   "settings": { ... },
