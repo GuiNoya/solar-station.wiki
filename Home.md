@@ -39,6 +39,8 @@ Observe que um mesmo dispositivo pode ser utilizado para monitor, retransmitir, 
 * [Disponibilização dos dados em nuvem](Nuvem)
 * [Codificação](Codificação)
 
-# [Uso como objeto de aprendizagem](IoT)
+# Uso como objeto de aprendizagem
+
+[Objeto de aprendizado](Objeto de Aprendizagem)
 
 # Conclusões
