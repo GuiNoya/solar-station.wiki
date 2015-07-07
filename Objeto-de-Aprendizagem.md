@@ -2,7 +2,7 @@
 
 O diagrama a seguir apresenta os principais conceitos envolvidos no projeto (domínio de conhecimento).
 
-<p align="center"><img src="Modelo Conceitual.png"/></p>
+<p align="center"><img src="Mapa Conceitual.png"/></p>
 
 ## Modelo Instrucional
 
