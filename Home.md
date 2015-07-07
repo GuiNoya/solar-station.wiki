@@ -41,6 +41,10 @@ Observe que um mesmo dispositivo pode ser utilizado para monitor, retransmitir, 
 
 # Uso como objeto de aprendizagem
 
-[Objeto de aprendizado](Objeto de Aprendizagem)
+Um objeto de aprendizagem é um recurso digital de transmissão de conhecimento (ensino) colaborativa e interativa. A ideia é que esses objetos possam ser reutilizados e recombinados: em diferentes cursos, diferentes contextos, por diferentes pessoas.
+
+Esses objetos podem ser disponibilizados como páginas web, animações, vídeos, etc., e ficam em repositórios.
+
+[Objetos de aprendizado deste projeto](Objeto de Aprendizagem)
 
 # Conclusões
