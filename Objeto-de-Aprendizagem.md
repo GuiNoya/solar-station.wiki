@@ -11,4 +11,4 @@ O modelo instrucional provê informações adicionais sobre os conceitos apresen
 <p align="center"><img src="Mapa Instrucional.png"/></p>
 
 ## Metadados
-Para facilitar a busca pelos objetos nos repositórios, eles são descritos com metadados, que descrevem as características relevantes do objeto.
+Os metaddos descrevem as características relevantes do objeto, auxiliando em sua busca e provendo uma visão completa simplificada.
