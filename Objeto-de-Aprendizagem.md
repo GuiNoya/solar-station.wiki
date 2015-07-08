@@ -1,6 +1,6 @@
 ## Modelo Conceitual
 
-O diagrama a seguir apresenta os principais conceitos envolvidos no projeto (domínio de conhecimento).
+O diagrama a seguir apresenta os principais conceitos envolvidos no projeto (domínio de conhecimento), seguindo a "Abordagem Integrada de Modelagem - Conceitual, Instrucional e Didática" (IMA-CID)
 
 <p align="center"><img src="Mapa Conceitual.png"/></p>
 
