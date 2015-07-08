@@ -8,5 +8,7 @@ O diagrama a seguir apresenta os principais conceitos envolvidos no projeto (dom
 
 O modelo instrucional provê informações adicionais sobre os conceitos apresentados (itens de informação; laranjas) e elementos instrucionais (azuis), que complementarão tais itens.
 
+<p align="center"><img src="Mapa Instrucional.png"/></p>
+
 ## Metadados
 Para facilitar a busca pelos objetos nos repositórios, eles são descritos com metadados, que descrevem as características relevantes do objeto.
