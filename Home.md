@@ -46,5 +46,3 @@ Um objeto de aprendizagem é um recurso digital de transmissão de conhecimento 
 Esses objetos podem ser disponibilizados como páginas web, animações, vídeos, etc., e ficam em repositórios.
 
 [Objetos de aprendizado deste projeto](Objeto de Aprendizagem)
-
-# Conclusões
